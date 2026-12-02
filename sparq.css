@@ -95,9 +95,6 @@ p{margin:0}
 .hero{padding:108px 0 0;overflow:hidden;min-height:100svh;display:flex;flex-direction:column}
 .hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:900px;height:900px;background:radial-gradient(closest-side,rgba(61,116,242,.32),rgba(61,116,242,0));pointer-events:none}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;position:relative;flex:1}
-.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px 7px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);font-size:13.5px;color:var(--on-dark-2);margin-bottom:22px}
-.pill svg{width:16px;height:16px;color:#F5C451;flex:none}
-.pill b{color:#fff;font-weight:500}
 h1{font-size:72px;line-height:1.05;letter-spacing:-.035em}
 @media (min-width:1101px){.hero h1{font-size:clamp(44px,3.95vw,57px)}}
 .rot{display:block;position:relative;height:1.05em;white-space:nowrap;color:#7EA3FF}
@@ -465,15 +462,13 @@ details p{padding:0 24px 22px;font-size:16px;line-height:1.65;color:var(--t-mute
   h3{font-size:21px}
   .page-hero h1{font-size:38px}
   .rot .d{display:none}.rot .m{display:block}
-  .hero{padding-top:88px;min-height:0}
+  .hero{padding-top:112px;min-height:0}
   .hero-grid{display:contents}
   .hero-grid>div:first-child{order:1;padding:0 24px}
   .hero .logos{order:2;margin-top:24px}
   .hero .vid{order:3;margin:8px 24px 0}
   .hero{padding-bottom:var(--pad)}
   .hero::before{width:520px;height:520px;inset:-10% -50% auto auto}
-  .pill{font-size:12px;margin-bottom:16px;padding:6px 12px 6px 8px}
-  .pill .pc{display:none}
   .sub{font-size:17px;margin-top:16px}
   .capture{flex-direction:column;align-items:stretch;padding:0;border:0;background:none;gap:10px;margin-top:24px}
   .capture input{flex:none;height:52px;padding:0 20px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16)}
