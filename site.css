@@ -116,7 +116,7 @@ p{margin:0}
 .dd:hover svg.cv,.dd:focus-within svg.cv{transform:rotate(180deg)}
 .dd-menu{position:absolute;top:calc(100% + 12px);left:50%;width:560px;padding:10px;border-radius:var(--r-lg);transform:translate(-50%,-6px);
   background:rgba(10,13,24,.9);border:1px solid var(--nline-2);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
-  box-shadow:0 40px 80px -30px rgba(0,0,0,.7);display:grid;grid-template-columns:1fr 1fr;gap:4px;opacity:0;visibility:hidden;transition:.22s}
+  box-shadow:0 40px 80px -30px rgba(0,0,0,.7);display:grid;grid-template-columns:1fr 1fr;gap:4px;opacity:0;visibility:hidden;transition:opacity .22s,transform .22s,visibility 0s .3s}
 .dd:hover .dd-menu,.dd:focus-within .dd-menu{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .dd-menu a{display:flex;gap:12px;padding:12px;border-radius:var(--r-sm);transition:background .15s}
 .dd-menu a:hover{background:rgba(255,255,255,.06)}
@@ -990,3 +990,6 @@ select.inp{background:var(--night-2)}
 .dd:hover .dd-menu,.dd:focus-within .dd-menu{transform:none}
 .callout a{color:var(--blue-2)}
 .sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* invisible bridge over the gap so the menu stays open while the pointer moves down */
+.dd-menu::before{content:"";position:absolute;left:0;right:0;top:-18px;height:18px}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu{transition-delay:0s}

@@ -43,8 +43,10 @@
     var ddb = dd.querySelector('button');
     var setDD = function (open) { dd.classList.toggle('open', open); ddb.setAttribute('aria-expanded', open); };
     ddb.addEventListener('click', function (e) { e.stopPropagation(); setDD(!dd.classList.contains('open')); });
-    dd.addEventListener('mouseenter', function () { if (w.matchMedia('(hover:hover)').matches) setDD(true); });
-    dd.addEventListener('mouseleave', function () { if (w.matchMedia('(hover:hover)').matches) setDD(false); });
+    var ddT, hov = function () { return w.matchMedia('(hover:hover)').matches; };
+    dd.addEventListener('mouseenter', function () { if (hov()) { clearTimeout(ddT); setDD(true); } });
+    // short grace period so a slightly off-line pointer path does not close the menu
+    dd.addEventListener('mouseleave', function () { if (hov()) ddT = setTimeout(function () { setDD(false); }, 300); });
     d.addEventListener('click', function () { setDD(false); });
     d.addEventListener('keydown', function (e) { if (e.key === 'Escape') setDD(false); });
   }
