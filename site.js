@@ -11,6 +11,18 @@
   var nav = $(".nav");
   var onScroll = function(){ if(nav) nav.classList.toggle("scrolled", window.scrollY > 30); };
   window.addEventListener("scroll", onScroll, {passive:true}); onScroll();
+  /* resources menu: opens on hover or click, closes after a short grace period */
+  var dd = $(".dd");
+  if(dd){
+    var ddb = $("button", dd), ddT;
+    var setDD = function(o){ dd.classList.toggle("open", o); ddb.setAttribute("aria-expanded", String(o)); };
+    var hov = function(){ return window.matchMedia("(hover:hover)").matches; };
+    ddb.addEventListener("click", function(e){ e.stopPropagation(); setDD(!dd.classList.contains("open")); });
+    dd.addEventListener("mouseenter", function(){ if(hov()){ clearTimeout(ddT); setDD(true); } });
+    dd.addEventListener("mouseleave", function(){ if(hov()) ddT = setTimeout(function(){ setDD(false); }, 300); });
+    document.addEventListener("click", function(e){ if(!dd.contains(e.target)) setDD(false); });
+    document.addEventListener("keydown", function(e){ if(e.key === "Escape") setDD(false); });
+  }
   var burger = $(".burger"), mnav = $(".mnav");
   if(burger && mnav){
     burger.addEventListener("click", function(){ mnav.hidden = !mnav.hidden; burger.setAttribute("aria-expanded", String(!mnav.hidden)); });

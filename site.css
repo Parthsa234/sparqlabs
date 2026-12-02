@@ -993,3 +993,5 @@ select.inp{background:var(--night-2)}
 /* invisible bridge over the gap so the menu stays open while the pointer moves down */
 .dd-menu::before{content:"";position:absolute;left:0;right:0;top:-18px;height:18px}
 .dd:hover .dd-menu,.dd:focus-within .dd-menu{transition-delay:0s}
+.dd.open .dd-menu{opacity:1;visibility:visible;transform:none;transition-delay:0s}
+.dd.open svg.cv{transform:rotate(180deg)}
