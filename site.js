@@ -196,7 +196,7 @@
         if(msg){ msg.style.color = "#FF8A8D"; msg.textContent = "Enter your work email so we know who to expect."; msg.hidden = false; }
         if(inp) inp.focus(); return;
       }
-      if(msg){ msg.style.color = ""; msg.innerHTML = "Thanks. Pick a time on Nish's calendar: <a href=\"https://cal.com/shrinish/30mins\" target=\"_blank\" rel=\"noopener\">cal.com/shrinish/30mins</a>"; msg.hidden = false; }
+      if(msg){ msg.style.color = ""; msg.innerHTML = "Thanks. Pick a time on Nish's calendar: <a href=\"https://cal.com/shrinishkarsh/sparq-labs-discovery-call\" target=\"_blank\" rel=\"noopener\">cal.com/shrinishkarsh/sparq-labs-discovery-call</a>"; msg.hidden = false; }
     });
   });
 

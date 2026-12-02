@@ -3,7 +3,7 @@
   'use strict';
   var d = document, w = window;
   var reduce = w.matchMedia && w.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var CAL_LINK = 'shrinish/30mins';
+  var CAL_LINK = 'shrinishkarsh/sparq-labs-discovery-call', CAL_NS = 'sparq-labs-discovery-call', CAL_EL = '#my-cal-inline-sparq-labs-discovery-call';
 
   /* ---------- measurement (brief rule 10) ----------
      Every event goes to window.dataLayer (GTM / GA4 ready) and to Vercel Analytics,
@@ -211,23 +211,35 @@
         p(cal, ar);
       };
     })(w, 'https://app.cal.com/embed/embed.js', 'init');
-    w.Cal('init', 'sparq', { origin: 'https://cal.com' });
-    w.Cal.ns.sparq('ui', { theme: 'dark', hideEventTypeDetails: false, layout: 'month_view', cssVarsPerTheme: { dark: { 'cal-brand': '#3D74F2' } } });
-    w.Cal.ns.sparq('on', { action: 'linkReady', callback: function () { calBox.classList.add('ready'); track('calendar_ready'); } });
-    w.Cal.ns.sparq('on', { action: 'bookingSuccessful', callback: function () { track('booking_completed', { email_prefilled: !!calState.email }); } });
-    w.Cal.ns.sparq('on', { action: 'bookingSuccessfulV2', callback: function () { track('booking_completed_v2'); } });
+    w.Cal('init', CAL_NS, { origin: 'https://app.cal.com' });
+    w.Cal.config = w.Cal.config || {};
+    w.Cal.config.forwardQueryParams = true;
+    var cal = w.Cal.ns[CAL_NS];
+    // colours mirror the site tokens so the scheduler reads as part of the page
+    cal('ui', {
+      theme: 'dark', hideEventTypeDetails: false, layout: 'month_view',
+      cssVarsPerTheme: { dark: {
+        'cal-brand': '#3D74F2', 'cal-brand-emphasis': '#2F63DD', 'cal-brand-text': '#FFFFFF',
+        'cal-bg': '#0A0E18', 'cal-bg-muted': '#0E1320', 'cal-bg-subtle': '#131A2A', 'cal-bg-emphasis': '#1B2335',
+        'cal-border': '#1E2638', 'cal-border-subtle': '#161D2C', 'cal-border-emphasis': '#2A3550', 'cal-border-booker': '#1E2638',
+        'cal-text': '#E9ECF3', 'cal-text-emphasis': '#FFFFFF', 'cal-text-subtle': '#A3ABBD', 'cal-text-muted': '#7C8598'
+      } }
+    });
+    cal('on', { action: 'linkReady', callback: function () { calBox.classList.add('ready'); track('calendar_ready'); } });
+    cal('on', { action: 'bookingSuccessful', callback: function () { track('booking_completed', { email_prefilled: !!calState.email }); } });
+    cal('on', { action: 'bookingSuccessfulV2', callback: function () { track('booking_completed_v2'); } });
     renderCal();
     // safety: reveal whatever loaded after 8s so the box never sits on a spinner
-    setTimeout(function () { calBox.classList.add('ready'); }, 8000);
+    setTimeout(function () { calBox.classList.add(calBox.querySelector('iframe') ? 'ready' : 'failed'); }, 8000);
   }
   function renderCal() {
-    var host = d.getElementById('cal-inline');
+    var host = d.querySelector(CAL_EL);
     if (!host || !w.Cal) return;
     host.innerHTML = '';
-    var cfg = { layout: 'month_view', theme: 'dark' };
+    var cfg = { layout: 'month_view', useSlotsViewOnSmallScreen: 'true', theme: 'dark' };
     if (calState.email) cfg.email = calState.email;
     if (calState.notes) cfg.notes = calState.notes;
-    w.Cal.ns.sparq('inline', { elementOrSelector: '#cal-inline', calLink: CAL_LINK, config: cfg });
+    w.Cal.ns[CAL_NS]('inline', { elementOrSelector: CAL_EL, calLink: CAL_LINK, config: cfg });
   }
   function openCal(email, notes, source) {
     var changed = (email && email !== calState.email) || (notes && notes !== calState.notes);
