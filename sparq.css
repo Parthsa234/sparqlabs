@@ -128,7 +128,7 @@ h1{font-size:72px;line-height:1.05;letter-spacing:-.035em}
 .marquee{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .track{display:flex;width:max-content;animation:mq 48s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
-.track ul{display:flex;align-items:center;gap:64px;margin:0;padding:0 32px;list-style:none}
+.track ul{display:flex;align-items:center;gap:80px;margin:0;padding:0 40px;list-style:none}
 .track li{height:28px;display:flex;align-items:center;font:600 22px/1 var(--f-display);letter-spacing:-.02em;color:#E9ECF3;white-space:nowrap}
 @keyframes mq{to{transform:translateX(-50%)}}
 
