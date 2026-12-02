@@ -221,7 +221,7 @@
       cssVarsPerTheme: { dark: {
         'cal-brand': '#3D74F2', 'cal-brand-emphasis': '#2F63DD', 'cal-brand-text': '#FFFFFF',
         'cal-bg': '#0A0E18', 'cal-bg-muted': '#0E1320', 'cal-bg-subtle': '#131A2A', 'cal-bg-emphasis': '#1B2335',
-        'cal-border': '#1E2638', 'cal-border-subtle': '#161D2C', 'cal-border-emphasis': '#2A3550', 'cal-border-booker': '#1E2638',
+        'cal-border': '#1E2638', 'cal-border-subtle': '#161D2C', 'cal-border-emphasis': '#2A3550', 'cal-border-booker': '#2A3654',
         'cal-text': '#E9ECF3', 'cal-text-emphasis': '#FFFFFF', 'cal-text-subtle': '#A3ABBD', 'cal-text-muted': '#7C8598'
       } }
     });

@@ -301,7 +301,9 @@ details p{padding:0 24px 22px;font-size:16px;line-height:1.65;color:var(--t-mute
 /* calendar: same surface colour as the Cal theme (#0A0E18) so the iframe edge disappears; height follows Cal's own auto-resize, no inner scroll */
 .cal{position:relative;border-radius:24px;background:#0A0E18;min-height:560px;overflow:hidden;transition:min-height .4s ease;box-shadow:0 40px 90px -40px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.07),0 0 90px -30px rgba(61,116,242,.35)}
 .cal::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(140deg,rgba(126,163,255,.55),rgba(255,255,255,.04) 35%,rgba(255,255,255,.04) 70%,rgba(79,184,181,.45));-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2}
-.cal.ready{min-height:0}
+.cal.ready{min-height:0;background:transparent;box-shadow:none;overflow:visible}
+.cal.ready::before{display:none}
+.cal.ready .cal-inline{padding:0}
 .cal-inline{width:100%;padding:8px}
 .cal-inline iframe{display:block}
 .cal iframe{width:100%!important;border:0;opacity:0;transition:opacity .4s}
