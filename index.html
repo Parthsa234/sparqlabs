@@ -1,1892 +1,403 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <title>Sparq Labs</title>
-  <meta name="claude:viewport-fit-sides" content="cover">
-  <meta name="description"
-    content="Sparq Labs builds and runs done-for-you outbound for B2B teams: email infrastructure, TAM mapping, enrichment, buying signals, AI-personalised copy, reply handling and booking. Campaign launch in 3 days.">
-  <meta name="theme-color" content="#05070D">
-  <link rel="icon" type="image/png" href="assets/favicon-32.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Poppins:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="site.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sparq Labs · Signal-led outbound that books qualified sales calls</title>
+<meta name="description" content="Sparq Labs runs your outbound end to end: we find accounts with a reason to buy now, write to them, handle every reply and put qualified calls on your calendar. Live in 3 days.">
+<link rel="canonical" href="https://getsparq.ai/">
+<meta name="theme-color" content="#05070D">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sparq Labs">
+<meta property="og:title" content="Your next client just raised a Series A. We book the call first.">
+<meta property="og:description" content="Signal-led outbound, run end to end by a senior GTM engineering team. Market map and 20 signal-matched accounts before you pay.">
+<meta property="og:url" content="https://getsparq.ai/">
+<meta property="og:image" content="https://getsparq.ai/assets/video-poster.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon-32.png">
+<link rel="preload" href="assets/fonts/sg-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/pp-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="sparq.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Sparq Labs","url":"https://getsparq.ai/","logo":"https://getsparq.ai/assets/favicon-32.png","email":"nishkarsh@getsparq.ai","sameAs":["https://www.linkedin.com/company/sparqai/","https://www.instagram.com/getsparqai/"],"address":[{"@type":"PostalAddress","addressLocality":"Bengaluru","addressCountry":"IN"},{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does it cost?","acceptedAnswer":{"@type":"Answer","text":"Managed outbound starts at $3,000 a month and runs up to $12,000 depending on scope and channels, with a three-month minimum. Sending infrastructure is billed at cost, in your name."}},{"@type":"Question","name":"Do you guarantee results?","acceptedAnswer":{"@type":"Answer","text":"We commit to a three-day launch once your offer, exclusions and access are approved. We do not guarantee meetings or revenue; targets are agreed in writing and reported against every week."}},{"@type":"Question","name":"Who owns the domains, inboxes and data?","acceptedAnswer":{"@type":"Answer","text":"You do. Domains and inboxes are bought for your business, and the lists we build are yours to keep if we stop working together."}}]}]}</script>
 </head>
-
 <body>
-  <div class="strip">
-    <div class="wrap"><span class="new"><i>NEW</i></span>
-      <div class="tk">
-        <div><span>Clay Cup 2026 · Top 3, India</span><span>996.3K emails sent from one workspace, Feb to
-            Jul</span><span>Campaign launch in 3 days</span><span>14.9% reply rate on a 5,602-contact
-            campaign</span><span>Positive replies answered in under 2 minutes</span><span>400+ inboxes across 130+
-            domains</span><span>Infrastructure billed at cost, in your name</span><span>Clay Cup 2026 · Top 3,
-            India</span><span>996.3K emails sent from one workspace, Feb to Jul</span><span>Campaign launch in 3
-            days</span><span>14.9% reply rate on a 5,602-contact campaign</span><span>Positive replies answered in under
-            2 minutes</span><span>400+ inboxes across 130+ domains</span><span>Infrastructure billed at cost, in your
-            name</span></div>
-      </div><a class="go" href="./#results">See the results →</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="Sparq Labs home"><svg viewBox="0 0 486 626" aria-hidden="true"> <path fill="#2E77FC" d="M113.9 372.4C85.0 367.2 56.8 348.5 41.2 324.2C21.9 294.0 18.4 258.1 31.1 219.8C34.9 208.3 45.9 185.5 53.5 173.5C88.4 118.4 145.4 74.6 221.1 44.7C261.1 28.8 305.8 16.8 357.0 8.1C396.3 1.4 421.1 -0.9 433.8 0.9C459.0 4.6 475.3 16.5 482.6 36.4C490.4 57.9 482.7 82.9 464.0 97.1C456.3 102.9 448.6 106.7 427.6 115.1C398.2 126.9 377.7 140.6 345.6 169.9C313.4 199.3 282.6 236.8 247.8 289.0C238.4 303.0 227.9 318.1 224.5 322.5C196.4 358.5 168.5 374.1 133.0 373.9C126.7 373.9 118.1 373.2 113.9 372.4Z" /> <path fill="#24BBBB" d="M52.5 625.0C23.7 620.4 4.4 603.0 0.8 578.5C-2.4 556.1 10.0 533.5 31.5 522.3C35.9 520.0 48.3 515.2 59.0 511.5C86.9 502.0 104.8 492.5 129.3 474.1C171.4 442.5 208.0 404.2 250.8 347.0C279.0 309.2 291.3 296.2 310.4 283.8C328.0 272.5 346.1 267.5 367.0 268.3C381.4 268.9 390.5 270.6 403.0 275.4C428.7 285.0 449.7 304.3 462.0 329.5C474.4 354.7 476.8 381.1 469.5 409.4C460.1 445.5 433.0 486.6 398.1 517.8C343.7 566.2 267.7 598.8 171.5 614.9C124.1 622.8 68.8 627.5 52.5 625.0Z" /> </svg>Sparq Labs</a>
+    <nav class="links" aria-label="Main">
+      <a href="#results">Results</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <div class="dd">
+        <button type="button" aria-expanded="false" aria-controls="res-menu">Resources <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+        <div class="dd-menu" id="res-menu">
+          <a href="blog.html">Blog<small>Playbooks from live campaigns</small></a>
+          <a href="labs.html">Free tools<small>Mailbox calculator, email checker, DNS builder</small></a>
+          <a href="tools.html">Tool stack<small>What we run, layer by layer</small></a>
+          <a href="https://gtme.school" rel="noopener">GTME.School<small>Learn to build it in-house</small></a>
+        </div>
+      </div>
+    </nav>
+    <a class="btn sm" href="#book" data-cta="nav">Book a call <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mmenu"><span></span></button>
+    <div class="mmenu" id="mmenu">
+      <a href="#results">Results</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="blog.html" class="sub-l">Blog</a>
+      <a href="labs.html" class="sub-l">Free tools</a>
+      <a href="tools.html" class="sub-l">Tool stack</a>
+      <a href="https://gtme.school" class="sub-l" rel="noopener">GTME.School</a>
+      <a class="btn" href="#book" data-cta="mobile-menu">Book a call</a>
     </div>
   </div>
-  <header class="nav">
-    <div class="wrap">
-      <nav class="nav-bar" aria-label="Main">
-        <a class="logo" href="./" aria-label="Sparq Labs home"><svg viewBox="0 0 486 626" aria-hidden="true">
-            <path fill="#2E77FC"
-              d="M113.9 372.4C85.0 367.2 56.8 348.5 41.2 324.2C21.9 294.0 18.4 258.1 31.1 219.8C34.9 208.3 45.9 185.5 53.5 173.5C88.4 118.4 145.4 74.6 221.1 44.7C261.1 28.8 305.8 16.8 357.0 8.1C396.3 1.4 421.1 -0.9 433.8 0.9C459.0 4.6 475.3 16.5 482.6 36.4C490.4 57.9 482.7 82.9 464.0 97.1C456.3 102.9 448.6 106.7 427.6 115.1C398.2 126.9 377.7 140.6 345.6 169.9C313.4 199.3 282.6 236.8 247.8 289.0C238.4 303.0 227.9 318.1 224.5 322.5C196.4 358.5 168.5 374.1 133.0 373.9C126.7 373.9 118.1 373.2 113.9 372.4Z" />
-            <path fill="#24BBBB"
-              d="M52.5 625.0C23.7 620.4 4.4 603.0 0.8 578.5C-2.4 556.1 10.0 533.5 31.5 522.3C35.9 520.0 48.3 515.2 59.0 511.5C86.9 502.0 104.8 492.5 129.3 474.1C171.4 442.5 208.0 404.2 250.8 347.0C279.0 309.2 291.3 296.2 310.4 283.8C328.0 272.5 346.1 267.5 367.0 268.3C381.4 268.9 390.5 270.6 403.0 275.4C428.7 285.0 449.7 304.3 462.0 329.5C474.4 354.7 476.8 381.1 469.5 409.4C460.1 445.5 433.0 486.6 398.1 517.8C343.7 566.2 267.7 598.8 171.5 614.9C124.1 622.8 68.8 627.5 52.5 625.0Z" />
-          </svg>Sparq Labs</a>
-        <div class="nav-links">
-          <a href="./" class="active">Home</a><a href="./#services">Services</a><a href="./#engine">The engine</a><a
-            href="./#results">Results</a><a href="pricing.html">Pricing</a>
-          <div class="dd"><button type="button" aria-haspopup="true">Resources <svg class="cv" viewBox="0 0 10 10">
-                <path d="M2 3.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-              </svg></button>
-            <div class="dd-menu"><a href="labs.html#mailbox"><span class="di"><svg viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="3" y="5" width="18" height="14" rx="2.5" />
-                    <path d="M3.5 7.5l8.5 6 8.5-6" />
-                  </svg></span><span><b>Mailbox calculator</b><small>Inboxes, domains and warm-up date for your
-                    volume</small></span></a><a href="labs.html#checker"><span class="di"><svg viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M4 12l5 5L20 6" />
-                  </svg></span><span><b>Cold email checker</b><small>Score your copy for spam words, length and
-                    links</small></span></a><a href="labs.html#generator"><span class="di"><svg viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M4 20h4L19 9l-4-4L4 16v4z" />
-                    <path d="M13.5 6.5l4 4" />
-                  </svg></span><span><b>Cold email generator</b><small>A signal-led 3-step sequence for one
-                    prospect</small></span></a><a href="labs.html#dns"><span class="di"><svg viewBox="0 0 24 24"
-                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z" />
-                  </svg></span><span><b>SPF &amp; DMARC builder</b><small>Generate the DNS records for a sending
-                    domain</small></span></a><a class="all" href="labs.html"><span
-                  style="display:flex;gap:12px;align-items:center"><span class="di"><svg viewBox="0 0 24 24" fill="none"
-                      stroke="currentColor" stroke-width="2">
-                      <rect x="4" y="4" width="7" height="7" rx="1.5" />
-                      <rect x="13" y="4" width="7" height="7" rx="1.5" />
-                      <rect x="4" y="13" width="7" height="7" rx="1.5" />
-                      <rect x="13" y="13" width="7" height="7" rx="1.5" />
-                    </svg></span><span><b>All free tools</b><small>No sign-up, runs in your
-                      browser</small></span></span><span style="width:16px;height:16px;color:#fff"><svg
-                    viewBox="0 0 16 16">
-                    <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                  </svg></span></a></div>
-          </div>
-          <a href="tools.html">Tools</a><a href="blog.html">Blog</a>
-        </div>
-        <div class="nav-cta"><a class="btn btn-blue btn-sm" href="./#book">Book a call<span class="ar"><svg
-                viewBox="0 0 16 16">
-                <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" />
-              </svg></span></a><button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg
-              viewBox="0 0 20 20">
-              <path d="M3 6h14M3 10h14M3 14h14" fill="none" stroke="currentColor" stroke-width="1.7"
-                stroke-linecap="round" />
-            </svg></button></div>
-      </nav>
-      <div class="mnav" hidden>
-        <a href="./">Home</a><a href="./#services">Services</a><a href="./#engine">The engine</a><a
-          href="./#results">Results</a><a href="pricing.html">Pricing</a>
-        <a href="labs.html">Free tools</a><a class="sub" href="labs.html#mailbox">Mailbox calculator</a><a class="sub"
-          href="labs.html#checker">Cold email checker</a><a class="sub" href="labs.html#generator">Cold email
-          generator</a><a class="sub" href="labs.html#dns">SPF &amp; DMARC builder</a>
-        <a href="tools.html">Tool stack</a><a href="blog.html">Blog</a><a href="./#book">Book a call</a>
-      </div>
-    </div>
-  </header>
-  <main id="main">
-    <section class="frame">
-      <div class="block dark spot hero">
-        <div class="gridlines"></div><span class="glow a"></span><span class="glow b"></span>
-        <span class="side-tag">01 · SIGNAL-LED OUTBOUND</span>
-        <div class="wrap">
-          <div class="hero-in">
-            <div>
-              <a class="feat-pill enter" href="#credentials"><img src="assets/badges/clay-expert.png" alt="">Clay
-                Certified Expert · Clay Cup 2026 Top 3, India <svg viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></a>
-              <h1 class="enter e2">Your next client <span class="rot" aria-live="polite"><span>just raised a Series
-                    A.</span><span>posted 4 SDR roles.</span><span>hired a new VP Sales.</span><span>switched their
-                    CRM.</span><span>hit your pricing page twice.</span></span>We book the call first.</h1>
-              <p class="lead enter e3">Sparq Labs builds and runs your whole outbound motion: email infrastructure, TAM
-                mapping, waterfall enrichment, buying signals, AI-personalised copy, reply handling and booking. <b>We
-                  build the pipeline. You close it.</b></p>
-              <form class="cap enter e4" data-book novalidate><label for="hero-email"
-                  style="position:absolute;left:-9999px">Work email</label><input id="hero-email" type="email"
-                  placeholder="Work email" autocomplete="email"><button class="btn btn-blue" type="submit"><img
-                    class="av" src="assets/nish-avatar.jpg" alt="" style="width:26px;height:26px;margin-left:-8px">Book
-                  a discovery call with Nish<span class="ar"><svg viewBox="0 0 16 16">
-                      <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                        stroke-linecap="round" stroke-linejoin="round" />
-                    </svg></span></button></form>
-              <p class="form-msg" hidden></p>
-              <p class="hero-note enter e5">Campaign launch in 3 days · 30-minute call · we map your plan either way</p>
-              <div class="hero-alt enter e5"><a class="btn btn-line btn-sm btn-noar" href="#audit">Get a free outbound
-                  audit</a><a class="btn btn-line btn-sm btn-noar" href="#engine">See the engine</a></div>
-            </div>
-            <div class="enter e3">
-              <div class="vsl" id="vsl">
-                <div class="vsl-bar"><i></i><span>Watch first · how the system works</span><span>Process · results ·
-                    investment</span></div>
-                <div class="vsl-frame"><img src="assets/vsl-poster.jpg"
-                    alt="Sparq Labs video: the five buying signals we build campaigns on" width="1280" height="720">
-                  <button class="vsl-play" type="button"
-                    data-vsl="https://player.vimeo.com/video/1104511410?h=8b4c047782"
-                    aria-label="Play the Sparq Labs video"><span class="pb"><svg viewBox="0 0 24 24"
-                        fill="currentColor">
-                        <path d="M7 4.5v15l13-7.5z" />
-                      </svg></span>
-                    <span class="meta"><span><b>SparqLabs · What we do</b><small>The system, the results and the
-                          investment</small></span><span class="dur">2:33</span></span></button>
-                </div>
-                <div class="vsl-alt"><span>Video not loading here?</span><a
-                    href="https://vimeo.com/1104511410/8b4c047782" target="_blank" rel="noopener">Watch it on Vimeo
-                    →</a></div>
-              </div>
-              <div class="wins"><a class="win-tile" href="#results"><span>MZ Media</span><b>41+</b><em>SQLs in
-                    August</em></a><a class="win-tile" href="#results"><span>HappyFolks</span><b>6.7%</b><em>reply
-                    rate</em></a><a class="win-tile" href="#results"><span>RouteElite</span><b>$38,440</b><em>new
-                    revenue</em></a></div>
-            </div>
-          </div>
-        </div>
-        <div class="wrap" style="padding-left:0;padding-right:0">
-          <div class="proofrow">
-            <div>
-              <div class="num" data-count="996.3" data-dec="1">996.3<em>K</em></div>
-              <p>emails sent from one Sparq workspace, February to July</p>
-            </div>
-            <div>
-              <div class="num" data-count="874">874</div>
-              <p>opportunities logged in that same workspace</p>
-            </div>
-            <div>
-              <div class="num" data-count="14.9" data-dec="1">14.9<em>%</em></div>
-              <p>reply rate on a single 5,602-contact campaign</p>
-            </div>
-            <div>
-              <div class="num" data-count="10000">10,000<em>+</em></div>
-              <p>emails a day of sending capacity, with live reputation checks</p>
-            </div>
-            <div class="badges"><span class="badge"><img src="assets/badges/clay-expert.png" alt="">Clay Certified
-                Expert</span><span class="badge"><img src="assets/tools/instantly.png" alt="">Instantly Certified
-                Expert</span><span class="badge"><img src="assets/badges/salesforce-cpq.png" alt="">Salesforce CPQ
-                Specialist</span><span class="badge"><span class="bi"><svg viewBox="0 0 20 20" fill="none"
-                    stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M6 3h8v4a4 4 0 0 1-8 0V3zM10 11v3M7 17h6M8 14h4" />
-                  </svg></span>Clay Cup 2026 · Top 3, India</span></div>
-          </div>
-          <p class="src-note">Source: client campaign dashboards, names removed. Reply rate counts every reply, positive
-            or not.</p>
-        </div>
-        <div class="ribbon" aria-hidden="true">
-          <div><span>Signal-led outbound</span><span>Campaign launch in 3 days</span><span>Infrastructure billed at
-              cost</span><span>Run by GTM engineers</span><span>Positive replies in under 2 minutes</span><span>Six
-              accounts max per engineer</span><span>Monday scorecard · Friday health score</span><span>Signal-led
-              outbound</span><span>Campaign launch in 3 days</span><span>Infrastructure billed at cost</span><span>Run
-              by GTM engineers</span><span>Positive replies in under 2 minutes</span><span>Six accounts max per
-              engineer</span><span>Monday scorecard · Friday health score</span></div>
-        </div>
-      </div>
-    </section>
-    <section class="trusted">
-      <div class="wrap">
-        <div class="trusted-head">
-          <h2>Trusted by <mark>13+</mark> <b>B2B teams</b> we've run outbound for</h2><a class="btn btn-white btn-sm"
-            href="#results">See case studies<span class="ar"><svg viewBox="0 0 16 16">
-                <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" />
-              </svg></span></a>
-        </div>
-      </div>
-      <div class="bigmarq">
-        <div>
-          <span>HappyFolks</span><i>✦</i><span>RouteElite</span><i>✦</i><span>OkayDone</span><i>✦</i><span>Zaap.ai</span><i>✦</i><span>LetsUnbound</span><i>✦</i><span>WiseMango</span><i>✦</i><span>Kontent
-            Media</span><i>✦</i><span>MZ Media</span><i>✦</i><span>FilterKing</span><i>✦</i><span>Sufix
-            Tech</span><i>✦</i><span>Workscape Designs</span><i>✦</i><span>byeHotelier</span><i>✦</i><span>Sales
-            Vantage</span><i>✦</i><span>HappyFolks</span><i>✦</i><span>RouteElite</span><i>✦</i><span>OkayDone</span><i>✦</i><span>Zaap.ai</span><i>✦</i><span>LetsUnbound</span><i>✦</i><span>WiseMango</span><i>✦</i><span>Kontent
-            Media</span><i>✦</i><span>MZ Media</span><i>✦</i><span>FilterKing</span><i>✦</i><span>Sufix
-            Tech</span><i>✦</i><span>Workscape Designs</span><i>✦</i><span>byeHotelier</span><i>✦</i><span>Sales
-            Vantage</span><i>✦</i></div>
-      </div>
-      <div class="wrap">
-        <p class="mono" style="color:var(--ink-3);margin:22px 0 6px">Meetings we've booked for clients include teams at
-        </p>
-      </div>
-      <div class="bigmarq outline rev">
-        <div>
-          <span>CEQUENS</span><i>✦</i><span>weteams</span><i>✦</i><span>FIFA</span><i>✦</i><span>yrefy</span><i>✦</i><span>CEQUENS</span><i>✦</i><span>weteams</span><i>✦</i><span>FIFA</span><i>✦</i><span>yrefy</span><i>✦</i><span>CEQUENS</span><i>✦</i><span>weteams</span><i>✦</i><span>FIFA</span><i>✦</i><span>yrefy</span><i>✦</i><span>CEQUENS</span><i>✦</i><span>weteams</span><i>✦</i><span>FIFA</span><i>✦</i><span>yrefy</span><i>✦</i><span>CEQUENS</span><i>✦</i><span>weteams</span><i>✦</i><span>FIFA</span><i>✦</i><span>yrefy</span><i>✦</i><span>CEQUENS</span><i>✦</i><span>weteams</span><i>✦</i><span>FIFA</span><i>✦</i><span>yrefy</span><i>✦</i><span>CEQUENS</span><i>✦</i><span>weteams</span><i>✦</i><span>FIFA</span><i>✦</i><span>yrefy</span><i>✦</i><span>CEQUENS</span><i>✦</i><span>weteams</span><i>✦</i><span>FIFA</span><i>✦</i><span>yrefy</span><i>✦</i>
-        </div>
-      </div>
-      <div class="stackmarq">
-        <div><span class="tl"><img src="assets/tools/clay.png" alt="Clay" loading="lazy" width="72"
-              height="72">Clay</span><span class="tl"><img src="assets/tools/prospeo.png" alt="Prospeo" loading="lazy"
-              width="72" height="72">Prospeo</span><span class="tl"><img src="assets/tools/apollo.png" alt="Apollo"
-              loading="lazy" width="72" height="72">Apollo</span><span class="tl"><img src="assets/tools/linkedin.png"
-              alt="Sales Navigator" loading="lazy" width="72" height="72">Sales Navigator</span><span class="tl"><img
-              src="assets/tools/leadmagic.png" alt="LeadMagic" loading="lazy" width="72"
-              height="72">LeadMagic</span><span class="tl"><img src="assets/tools/bettercontact.png" alt="BetterContact"
-              loading="lazy" width="72" height="72">BetterContact</span><span class="tl"><img
-              src="assets/tools/findymail.png" alt="Findymail" loading="lazy" width="72"
-              height="72">Findymail</span><span class="tl"><img src="assets/tools/smartlead.png" alt="Smartlead"
-              loading="lazy" width="72" height="72">Smartlead</span><span class="tl"><img
-              src="assets/tools/instantly.png" alt="Instantly" loading="lazy" width="72"
-              height="72">Instantly</span><span class="tl"><img src="assets/tools/emailbison.png" alt="EmailBison"
-              loading="lazy" width="72" height="72">EmailBison</span><span class="tl"><img
-              src="assets/tools/heyreach.png" alt="HeyReach" loading="lazy" width="72" height="72">HeyReach</span><span
-            class="tl"><img src="assets/tools/n8n.png" alt="n8n" loading="lazy" width="72" height="72">n8n</span><span
-            class="tl"><img src="assets/tools/claude.png" alt="Claude" loading="lazy" width="72"
-              height="72">Claude</span><span class="tl"><img src="assets/tools/chatgpt.png" alt="ChatGPT" loading="lazy"
-              width="72" height="72">ChatGPT</span><span class="tl"><img src="assets/tools/trigify.png" alt="Trigify"
-              loading="lazy" width="72" height="72">Trigify</span><span class="tl"><img src="assets/tools/rb2b.png"
-              alt="RB2B" loading="lazy" width="72" height="72">RB2B</span><span class="tl"><img
-              src="assets/tools/octave.png" alt="Octave" loading="lazy" width="72" height="72">Octave</span><span
-            class="tl"><img src="assets/tools/hubspot.png" alt="HubSpot" loading="lazy" width="72"
-              height="72">HubSpot</span><span class="tl"><img src="assets/tools/gohighlevel.png" alt="GoHighLevel"
-              loading="lazy" width="72" height="72">GoHighLevel</span><span class="tl"><img
-              src="assets/tools/ocean-io.png" alt="Ocean.io" loading="lazy" width="72" height="72">Ocean.io</span><span
-            class="tl"><img src="assets/tools/builtwith.png" alt="BuiltWith" loading="lazy" width="72"
-              height="72">BuiltWith</span><span class="tl"><img src="assets/tools/apify.png" alt="Apify" loading="lazy"
-              width="72" height="72">Apify</span><span class="tl"><img src="assets/tools/perplexity.png"
-              alt="Perplexity" loading="lazy" width="72" height="72">Perplexity</span><span class="tl"><img
-              src="assets/tools/zoominfo.png" alt="ZoomInfo" loading="lazy" width="72" height="72">ZoomInfo</span><span
-            class="tl"><img src="assets/tools/clay.png" alt="Clay" loading="lazy" width="72"
-              height="72">Clay</span><span class="tl"><img src="assets/tools/prospeo.png" alt="Prospeo" loading="lazy"
-              width="72" height="72">Prospeo</span><span class="tl"><img src="assets/tools/apollo.png" alt="Apollo"
-              loading="lazy" width="72" height="72">Apollo</span><span class="tl"><img src="assets/tools/linkedin.png"
-              alt="Sales Navigator" loading="lazy" width="72" height="72">Sales Navigator</span><span class="tl"><img
-              src="assets/tools/leadmagic.png" alt="LeadMagic" loading="lazy" width="72"
-              height="72">LeadMagic</span><span class="tl"><img src="assets/tools/bettercontact.png" alt="BetterContact"
-              loading="lazy" width="72" height="72">BetterContact</span><span class="tl"><img
-              src="assets/tools/findymail.png" alt="Findymail" loading="lazy" width="72"
-              height="72">Findymail</span><span class="tl"><img src="assets/tools/smartlead.png" alt="Smartlead"
-              loading="lazy" width="72" height="72">Smartlead</span><span class="tl"><img
-              src="assets/tools/instantly.png" alt="Instantly" loading="lazy" width="72"
-              height="72">Instantly</span><span class="tl"><img src="assets/tools/emailbison.png" alt="EmailBison"
-              loading="lazy" width="72" height="72">EmailBison</span><span class="tl"><img
-              src="assets/tools/heyreach.png" alt="HeyReach" loading="lazy" width="72" height="72">HeyReach</span><span
-            class="tl"><img src="assets/tools/n8n.png" alt="n8n" loading="lazy" width="72" height="72">n8n</span><span
-            class="tl"><img src="assets/tools/claude.png" alt="Claude" loading="lazy" width="72"
-              height="72">Claude</span><span class="tl"><img src="assets/tools/chatgpt.png" alt="ChatGPT" loading="lazy"
-              width="72" height="72">ChatGPT</span><span class="tl"><img src="assets/tools/trigify.png" alt="Trigify"
-              loading="lazy" width="72" height="72">Trigify</span><span class="tl"><img src="assets/tools/rb2b.png"
-              alt="RB2B" loading="lazy" width="72" height="72">RB2B</span><span class="tl"><img
-              src="assets/tools/octave.png" alt="Octave" loading="lazy" width="72" height="72">Octave</span><span
-            class="tl"><img src="assets/tools/hubspot.png" alt="HubSpot" loading="lazy" width="72"
-              height="72">HubSpot</span><span class="tl"><img src="assets/tools/gohighlevel.png" alt="GoHighLevel"
-              loading="lazy" width="72" height="72">GoHighLevel</span><span class="tl"><img
-              src="assets/tools/ocean-io.png" alt="Ocean.io" loading="lazy" width="72" height="72">Ocean.io</span><span
-            class="tl"><img src="assets/tools/builtwith.png" alt="BuiltWith" loading="lazy" width="72"
-              height="72">BuiltWith</span><span class="tl"><img src="assets/tools/apify.png" alt="Apify" loading="lazy"
-              width="72" height="72">Apify</span><span class="tl"><img src="assets/tools/perplexity.png"
-              alt="Perplexity" loading="lazy" width="72" height="72">Perplexity</span><span class="tl"><img
-              src="assets/tools/zoominfo.png" alt="ZoomInfo" loading="lazy" width="72" height="72">ZoomInfo</span></div>
-      </div>
-      <div class="wrap sub"><span><b>The stack we run every day</b> · in use on live client programmes</span><a
-          href="tools.html" style="color:var(--ink);font-weight:600">See the full stack →</a></div>
-    </section>
-    <section class="sec" id="about-sparq">
-      <div class="wrap">
-        <div class="about-grid">
-          <div style="display:grid;gap:12px;align-content:start"><span class="label"><b>01</b> About</span>
-            <h3 style="font-weight:500;color:var(--ink-2)">What is Sparq Labs?</h3>
-          </div>
-          <p class="about-txt reveal-words">A GTM engineering firm that builds and runs <span class="pic"><img
-                src="assets/tools/clay.png" alt=""></span> signal-led outbound for B2B teams. Every campaign starts from
-            a live buying signal, runs on infrastructure in <span class="pic"><img src="assets/tools/smartlead.png"
-                alt=""></span> your name, and is measured on one thing: qualified calls on your calendar.</p>
-        </div>
-        <div class="bento">
-          <div class="card n bx b-run rv">
-            <div class="bx-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linejoin="round">
-                  <path d="M12 3l9 5-9 5-9-5 9-5z" />
-                  <path d="M3 13l9 5 9-5" />
-                </svg></span>What we run</div>
-            <div class="pillcloud"><span style="--rt:-3deg">Outbound infrastructure</span><span class="bl"
-                style="--rt:2deg">Managed outbound</span><span style="--rt:1deg">GTM engineering</span><span class="ol"
-                style="--rt:-2deg">RevOps</span><span class="tl2" style="--rt:3deg">Reply desk &amp; booking</span>
-            </div>
-          </div>
-          <div class="card bx b-where rv d1">
-            <div class="bx-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2">
-                  <circle cx="12" cy="12" r="9" />
-                  <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
-                </svg></span>Where we run it</div>
-            <div class="tiles"><span class="tile"><img src="assets/tools/smartlead.png" alt="Smartlead" loading="lazy"
-                  width="72" height="72">Smartlead</span><span class="tile"><img src="assets/tools/instantly.png"
-                  alt="Instantly" loading="lazy" width="72" height="72">Instantly</span><span class="tile"><img
-                  src="assets/tools/emailbison.png" alt="EmailBison" loading="lazy" width="72"
-                  height="72">EmailBison</span><span class="tile"><img src="assets/tools/heyreach.png" alt="HeyReach"
-                  loading="lazy" width="72" height="72">HeyReach</span><span class="tile"><img
-                  src="assets/tools/linkedin.png" alt="Sales Navigator" loading="lazy" width="72" height="72">Sales
-                Navigator</span><span class="tile"><img src="assets/tools/vapi.png" alt="Vapi" loading="lazy" width="72"
-                  height="72">Vapi</span><span class="tile"><img src="assets/tools/hubspot.png" alt="HubSpot"
-                  loading="lazy" width="72" height="72">HubSpot</span><span class="tile"><img
-                  src="assets/tools/clay.png" alt="Clay" loading="lazy" width="72" height="72">Clay</span></div>
-          </div>
-          <div class="card b bx b-who rv d2">
-            <div class="bx-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round">
-                  <circle cx="9" cy="8" r="4" />
-                  <path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6" />
-                </svg></span>Who it is for</div>
-            <p class="big">Growing B2B teams, enterprise and agencies</p>
-            <p style="font-size:13px;opacity:.85">Across India, the US, the UK and the GCC.</p>
-          </div>
-          <div class="card bx b-check rv d3">
-            <div class="bx-h"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                  stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z" />
-                  <path d="M8.5 12l2.5 2.5 4.5-5" />
-                </svg></span>How you can check</div>
-            <div class="checklist">
-              <div><img src="assets/badges/clay-expert.png" alt="">Clay Certified Expert</div>
-              <div><img src="assets/tools/instantly.png" alt="">Instantly Certified Expert</div>
-              <div><img src="assets/badges/salesforce-cpq.png" alt="">Salesforce CPQ Specialist</div>
-              <div><span class="bi"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M6 3h8v4a4 4 0 0 1-8 0V3zM10 11v3M7 17h6M8 14h4" />
-                  </svg></span>Clay Cup 2026 · Top 3 finalist, India</div>
-              <div><span class="bi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                    stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z" />
-                  </svg></span>Microsoft Indirect CSP Reseller</div>
-            </div>
-          </div>
-        </div>
-        <div class="foot-line"><span style="display:inline-flex;gap:8px;align-items:center"><span
-              style="width:16px;height:16px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2">
-                <path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" />
-                <circle cx="12" cy="9" r="2.5" />
-              </svg></span>Offices in Bengaluru and Dubai.</span><a href="#about">Meet the founder <svg
-              viewBox="0 0 16 16">
-              <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg></a></div>
-      </div>
-    </section>
-    <section class="frame">
-      <div class="block dark spot sigblock">
-        <div class="gridlines"></div>
-        <div style="position:relative"><span class="label"><b>02</b> Signal-led, defined</span>
-          <h2 class="reveal-words" style="margin-top:18px">What is signal-led outbound?</h2>
-          <p class="lead" style="margin-top:18px">It starts from something that just happened at the account, such as a
-            funding round, a new sales leader, a hiring spike, a CRM switch or a visit to your pricing page, and reaches
-            the buyer while that window is open. The same engine runs across email, LinkedIn and calling.</p>
-          <div class="feed">
-            <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">live_buying_signals ·
-                your market</span><span class="r live">7 new today</span></div>
-            <div class="vp">
-              <div class="tr">
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round">
-                      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-                    </svg></span>
-                  <div><b>Series A closed, $14M</b><small>B2B SaaS · 120 staff · US</small></div><span
-                    class="tag funding">funding</span><time>09:42</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round">
-                      <circle cx="9" cy="8" r="4" />
-                      <path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6" />
-                    </svg></span>
-                  <div><b>Posted 4 SDR roles this week</b><small>Revenue team scaling</small></div><span
-                    class="tag hiring">hiring</span><time>09:37</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2">
-                      <rect x="3" y="7" width="18" height="13" rx="2" />
-                      <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
-                    </svg></span>
-                  <div><b>New VP Sales started</b><small>Day 18 in seat · building a stack</small></div><span
-                    class="tag job_change">job_change</span><time>09:31</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2">
-                      <rect x="3" y="4" width="18" height="12" rx="2" />
-                      <path d="M8 20h8M12 16v4" />
-                    </svg></span>
-                  <div><b>Moved from Salesforce to HubSpot</b><small>CRM switch in motion</small></div><span
-                    class="tag tech_stack">tech_stack</span><time>09:24</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2">
-                      <circle cx="12" cy="12" r="9" />
-                      <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
-                    </svg></span>
-                  <div><b>Pricing page visited twice</b><small>Company identified by visitor de-anon</small></div><span
-                    class="tag intent">intent</span><time>09:18</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M3 17l6-6 4 4 8-8" />
-                      <path d="M14 7h7v7" />
-                    </svg></span>
-                  <div><b>Headcount up 22% in 90 days</b><small>Ops and finance hires</small></div><span
-                    class="tag growth">growth</span><time>09:11</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round">
-                      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-                    </svg></span>
-                  <div><b>Opened a Dubai office</b><small>New territory, new vendors</small></div><span
-                    class="tag expansion">expansion</span><time>09:05</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round">
-                      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-                    </svg></span>
-                  <div><b>Series A closed, $14M</b><small>B2B SaaS · 120 staff · US</small></div><span
-                    class="tag funding">funding</span><time>09:42</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round">
-                      <circle cx="9" cy="8" r="4" />
-                      <path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6" />
-                    </svg></span>
-                  <div><b>Posted 4 SDR roles this week</b><small>Revenue team scaling</small></div><span
-                    class="tag hiring">hiring</span><time>09:37</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2">
-                      <rect x="3" y="7" width="18" height="13" rx="2" />
-                      <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
-                    </svg></span>
-                  <div><b>New VP Sales started</b><small>Day 18 in seat · building a stack</small></div><span
-                    class="tag job_change">job_change</span><time>09:31</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2">
-                      <rect x="3" y="4" width="18" height="12" rx="2" />
-                      <path d="M8 20h8M12 16v4" />
-                    </svg></span>
-                  <div><b>Moved from Salesforce to HubSpot</b><small>CRM switch in motion</small></div><span
-                    class="tag tech_stack">tech_stack</span><time>09:24</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2">
-                      <circle cx="12" cy="12" r="9" />
-                      <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
-                    </svg></span>
-                  <div><b>Pricing page visited twice</b><small>Company identified by visitor de-anon</small></div><span
-                    class="tag intent">intent</span><time>09:18</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <path d="M3 17l6-6 4 4 8-8" />
-                      <path d="M14 7h7v7" />
-                    </svg></span>
-                  <div><b>Headcount up 22% in 90 days</b><small>Ops and finance hires</small></div><span
-                    class="tag growth">growth</span><time>09:11</time>
-                </div>
-                <div class="fr"><span class="fi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                      stroke-width="2" stroke-linecap="round">
-                      <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
-                    </svg></span>
-                  <div><b>Opened a Dubai office</b><small>New territory, new vendors</small></div><span
-                    class="tag expansion">expansion</span><time>09:05</time>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="qcards" style="position:relative">
-          <div class="qcard rv d0"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linejoin="round">
-                <path d="M3 5h18l-7 8v6l-4 2v-8z" />
-              </svg></span>
-            <h3>How is it different from regular cold email?</h3>
-            <p>Regular cold email picks a list by title and industry and sends the same pitch to everyone on it.
-              Signal-led outbound filters that list down to accounts showing a reason to buy now, then writes the first
-              line around that reason. Fewer sends, higher reply rates, and much less damage to your domains.</p><span
-              class="n">01</span>
-          </div>
-          <div class="qcard rv d1"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M2.5 12h4l2.5-6 4 12 3-8 1.5 2h4" />
-              </svg></span>
-            <h3>Which buying signals matter most in B2B?</h3>
-            <p>The ones that change budgets or owners: funding, leadership changes, hiring for roles your product
-              supports, technology changes, expansion and first-party intent. We score each account on fit and signal
-              strength before anyone is contacted.</p><span class="n">02</span>
-          </div>
-          <div class="qcard rv d2"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linejoin="round">
-                <path d="M12 3l9 5-9 5-9-5 9-5z" />
-                <path d="M3 13l9 5 9-5" />
-              </svg></span>
-            <h3>Do I need my own data tools?</h3>
-            <p>No. Data, enrichment and signal tools are part of how we run your programme. Sending domains and inboxes
-              are bought in your name and billed at cost.</p><span class="n">03</span>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="sec" id="results">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="l"><span class="label"><b>03</b> Selected client work · 2026</span>
-            <h2 class="reveal-words">Eight programmes. Real campaign outcomes.</h2>
-          </div>
-          <p class="lead">Same operating model every time: live buying signals, verified lists, infrastructure in your
-            name and a reply desk answering positives in under two minutes.</p>
-        </div>
-        <div class="rgrid"><a class="card n lift rcard w2 rv" href="#results"><span class="notch"
-              aria-hidden="true"><span><svg viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span><span class="rings"></span>
-            <div class="top"><span class="mk">MM</span><b>MZ Media</b></div><span class="sector">SaaS product video
-              agency</span>
-            <div class="big"><span class="num">41+</span><span>SQLs in August</span></div>
-            <p>35K+ emails in August across email, LinkedIn, Loom and AI voice, with an n8n reply agent routing interest
-              into GoHighLevel.</p><span class="rd">Client reporting · 2026</span>
-          </a><a class="card  lift rcard rv" href="#results"><span class="notch" aria-hidden="true"><span><svg
-                  viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span>
-            <div class="top"><span class="mk">HA</span><b>HappyFolks</b></div><span class="sector">HR tech ·
-              India</span>
-            <div class="big"><span class="num">6.7%</span><span>reply rate</span></div>
-            <p>25 opportunities from 549 contacts after eight tests isolated the right HR-leader segment.</p><span
-              class="rd">Client reporting · 2026</span>
-          </a><a class="card  lift rcard rv" href="#results"><span class="notch" aria-hidden="true"><span><svg
-                  viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span>
-            <div class="top"><span class="mk">RO</span><b>RouteElite</b></div><span class="sector">Logistics · US</span>
-            <div class="big"><span class="num">$38,440</span><span>new revenue</span></div>
-            <p>350+ recurring subscriptions. Response rate rose from 0.5% to 5%+ within 60 days.</p><span
-              class="rd">Client reporting · 2026</span>
-          </a><a class="card  lift rcard rv" href="#results"><span class="notch" aria-hidden="true"><span><svg
-                  viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span>
-            <div class="top"><span class="mk">OK</span><b>OkayDone</b></div><span class="sector">Agency ·
-              Bengaluru</span>
-            <div class="big"><span class="num">6.42%</span><span>reply rate</span></div>
-            <p>1,411 replies and 169 positive replies from 21,991 emails to brands with real budgets.</p><span
-              class="rd">Client reporting · 2026</span>
-          </a><a class="card g lift rcard w2 rv" href="#results"><span class="notch" aria-hidden="true"><span><svg
-                  viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span><span class="rings"></span>
-            <div class="top"><span class="mk">FI</span><b>FilterKing</b></div><span class="sector">Industrial ·
-              HVAC</span>
-            <div class="big"><span class="num">76</span><span>opportunities</span></div>
-            <p>Rebuilt the list, kept the copy. 47% of replies became opportunities.</p><span class="rd">Client
-              reporting · 2026</span>
-          </a><a class="card  lift rcard rv" href="#results"><span class="notch" aria-hidden="true"><span><svg
-                  viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span>
-            <div class="top"><span class="mk">ZA</span><b>Zaap.ai</b></div><span class="sector">Creator-economy
-              SaaS</span>
-            <div class="big"><span class="num">300+</span><span>sign-ups</span></div>
-            <p>600K+ shoutout impressions; 1,053 replies from 21,777 sends.</p><span class="rd">Client reporting ·
-              2026</span>
-          </a><a class="card  lift rcard rv" href="#results"><span class="notch" aria-hidden="true"><span><svg
-                  viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span>
-            <div class="top"><span class="mk">LE</span><b>LetsUnbound</b></div><span class="sector">EdTech · India +
-              UAE</span>
-            <div class="big"><span class="num">18</span><span>school meetings in 2 weeks</span></div>
-            <p>11 opportunities, five UAE agency meetings and 20+ interested parents.</p><span class="rd">Client
-              reporting · 2026</span>
-          </a><a class="card  lift rcard rv" href="#results"><span class="notch" aria-hidden="true"><span><svg
-                  viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span>
-            <div class="top"><span class="mk">ST</span><b>Sufix Tech</b></div><span class="sector">VA staffing ·
-              US</span>
-            <div class="big"><span class="num">6.0%</span><span>reply rate · hiring lane</span></div>
-            <p>70 replies from 1,213 contacts after a 0.84% generic first test.</p><span class="rd">Client reporting ·
-              2026</span>
-          </a>
-          <div class="card rcard end rv"><span class="num">8</span>
-            <div>
-              <h3>Programmes in 2026, one operating model.</h3><a class="btn btn-ink btn-sm" href="#book">Book a
-                strategy call<span class="ar"><svg viewBox="0 0 16 16">
-                    <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                  </svg></span></a>
-            </div>
-          </div>
-        </div>
-        <p class="disc">Results are specific to each engagement and are not a promise of future performance. Source:
-          client sending dashboards and client-reported revenue.</p>
-      </div>
-    </section>
-    <section class="frame">
-      <div class="block dark spot spot-blk">
-        <div class="gridlines"></div>
-        <div class="spot-head" style="position:relative"><span class="pill-dk"><span class="live">live</span> Receipts ·
-            client sending dashboards, names removed</span>
-          <h2 class="reveal-words">Screenshots, not adjectives.</h2>
-          <p class="lead" style="text-align:center">Live sending dashboards from client accounts. Open tracking stays
-            off to protect deliverability, so opens read 0%.</p>
-        </div>
-        <div class="spot-grid" style="position:relative">
-          <div class="chart-card rv">
-            <div>
-              <div class="t"><span style="width:16px;height:16px"><svg viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M3 17l6-6 4 4 8-8" />
-                    <path d="M14 7h7v7" />
-                  </svg></span>Reply rate by campaign</div>
-              <div class="scale" style="margin-top:4px">share of contacts who replied · scale 0–16%</div>
-            </div>
-            <div class="bars">
-              <div class="bc"><em>11.6%</em><i class="" data-h="1" style="height:72.5%"></i><small>C-suite</small></div>
-              <div class="bc"><em>14.9%</em><i class="" data-h="1" style="height:93.1%"></i><small>5.6K list</small>
-              </div>
-              <div class="bc"><em>15.2%</em><i class="pk" data-h="1" style="height:95.0%"></i><small>2.7K list</small>
-              </div>
-              <div class="bc"><em>10.2%</em><i class="" data-h="1" style="height:63.7%"></i><small>1.6K list</small>
-              </div>
-            </div>
-            <div class="big">15.2%</div>
-          </div>
-          <div class="shots rv d1"
-            data-shots="[[&quot;One workspace \u00b7 Feb to Jul&quot;, &quot;996.3K sent \u00b7 1.7% reply rate \u00b7 874 opportunities&quot;], [&quot;One client \u00b7 Jan to Feb&quot;, &quot;24.8K sent \u00b7 2.3% reply rate \u00b7 183 opportunities&quot;], [&quot;One client \u00b7 July&quot;, &quot;13.4K sent \u00b7 2.0% reply rate \u00b7 64 opportunities&quot;], [&quot;A 549-contact list \u00b7 Jan to Feb&quot;, &quot;549 contacted \u00b7 37 replies \u00b7 25 opportunities&quot;]]">
-            <div class="sbar"><span>analytics · client accounts</span><span class="ct"><span class="ctn mono">01 /
-                  04</span><button class="ibtn" type="button" data-step="-1" aria-label="Previous screenshot"><svg
-                    viewBox="0 0 16 16">
-                    <path d="M13 8H3M7 4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                  </svg></button><button class="ibtn" type="button" data-step="1" aria-label="Next screenshot"><svg
-                    viewBox="0 0 16 16">
-                    <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                  </svg></button></span></div>
-            <div class="stage"><img src="assets/proof/dash-996k.jpg"
-                alt="Sending dashboard: 996.3K sent · 1.7% reply rate · 874 opportunities" loading="lazy"><img
-                src="assets/proof/dash-24k.jpg"
-                alt="Sending dashboard: 24.8K sent · 2.3% reply rate · 183 opportunities" loading="lazy"><img
-                src="assets/proof/dash-13k.jpg" alt="Sending dashboard: 13.4K sent · 2.0% reply rate · 64 opportunities"
-                loading="lazy"><img src="assets/proof/dash-549.jpg"
-                alt="Sending dashboard: 549 contacted · 37 replies · 25 opportunities" loading="lazy"></div>
-            <div class="cap2"><b></b><span></span></div>
-          </div>
-        </div>
-        <div class="minis" style="position:relative">
-          <div class="mini rv">
-            <div class="num">11.6%</div><span>of 1,185 contacts replied</span>
-            <div class="rr"><span>Replies <b>137</b></span><span>Opps <b>52</b></span></div>
-          </div>
-          <div class="mini rv">
-            <div class="num">14.9%</div><span>of 5,602 contacts replied</span>
-            <div class="rr"><span>Replies <b>835</b></span><span>Opps <b>196</b></span></div>
-          </div>
-          <div class="mini rv">
-            <div class="num">15.2%</div><span>of 2,743 contacts replied</span>
-            <div class="rr"><span>Replies <b>418</b></span><span>Opps <b>108</b></span></div>
-          </div>
-          <div class="mini rv">
-            <div class="num">10.2%</div><span>of 1,565 contacts replied</span>
-            <div class="rr"><span>Replies <b>160</b></span><span>Opps <b>51</b></span></div>
-          </div>
-        </div>
-        <div class="cta-strip" style="position:relative">
-          <p><b>Want this running on your account?</b> Talk to the GTM engineer who would run it.</p><a
-            class="btn btn-blue btn-sm" href="#book">Book a strategy call<span class="ar"><svg viewBox="0 0 16 16">
-                <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" />
-              </svg></span></a>
-        </div>
-      </div>
-    </section>
-    <section class="sec" id="services">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="l"><span class="label"><b>04</b> Services</span>
-            <h2 class="reveal-words">Solutions built to scale with you</h2>
-          </div>
-          <p class="lead">Pick the level of support that fits where your outbound is today. Every engagement is run by a
-            GTM engineer, not an account manager.</p>
-        </div>
-        <div class="svc" data-tabs data-auto="7000">
-          <div class="svc-list" role="tablist"><button class="svc-tab" type="button" data-tab="infra" role="tab"><span
-                class="i">01</span><span class="h">Outbound infrastructure</span><span class="go"><svg
-                  viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span><small>Land in the inbox. Not spam.</small><span class="bar"></span></button><button
-              class="svc-tab" type="button" data-tab="managed" role="tab"><span class="i">02</span><span
-                class="h">Managed outbound</span><span class="go"><svg viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span><small>Your outbound engine. Fully run.</small><span class="bar"></span></button><button
-              class="svc-tab" type="button" data-tab="eng" role="tab"><span class="i">03</span><span class="h">GTM
-                engineering &amp; RevOps</span><span class="go"><svg viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span><small>Workflows that keep pipeline moving.</small><span class="bar"></span></button>
-            <div class="caps" style="margin-top:20px"><span class="chip">Email infrastructure</span><span
-                class="chip">TAM mapping &amp; list building</span><span class="chip">Waterfall enrichment</span><span
-                class="chip">Buying-intent signals</span><span class="chip">Account &amp; contact scoring</span><span
-                class="chip">AI-personalised copy</span><span class="chip">Email + LinkedIn sequences</span><span
-                class="chip">Reply desk &amp; booking</span><span class="chip">CRM, nurture &amp; revenue
-                workflows</span></div>
-          </div>
-          <div>
-            <div class="card n svc-panel" data-panel="infra"><span class="ico"><svg viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z" />
-                </svg></span>
-              <div>
-                <h3>Outbound infrastructure</h3>
-              </div>
-              <p class="tlc">Land in the inbox. Not spam.</p>
-              <p style="color:var(--on-night-2)">Domains and inboxes bought, authenticated with SPF, DKIM and DMARC,
-                warmed and seed-tested twice a week. We run 400+ inboxes across 130+ domains today.</p>
-              <ul class="ticks boxed">
-                <li>Lookalike domains and inboxes in your name</li>
-                <li>SPF, DKIM and DMARC configured</li>
-                <li>Warm-up and placement seed tests twice a week</li>
-                <li>Sequencer set up with rotation and limits</li>
-              </ul>
-              <div class="pfoot"><span><span style="width:15px;height:15px"><svg viewBox="0 0 24 24" fill="none"
-                      stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                      <circle cx="9" cy="8" r="4" />
-                      <path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6" />
-                    </svg></span>Run by a GTM engineer</span><span><span style="width:15px;height:15px"><svg
-                      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                      <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
-                    </svg></span>Monday scorecard</span><a class="btn btn-white btn-sm" href="pricing.html#infra">View
-                  pricing<span class="ar"><svg viewBox="0 0 16 16">
-                      <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                        stroke-linecap="round" stroke-linejoin="round" />
-                    </svg></span></a></div>
-            </div>
-            <div class="card n svc-panel" data-panel="managed" hidden><span class="ico"><svg viewBox="0 0 24 24"
-                  fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M2.5 12h4l2.5-6 4 12 3-8 1.5 2h4" />
-                </svg></span>
-              <div>
-                <h3>Managed outbound</h3>
-              </div>
-              <p class="tlc">Your outbound engine. Fully run.</p>
-              <p style="color:var(--on-night-2)">TAM mapping, waterfall enrichment, buying signals, AI-personalised
-                copy, email and LinkedIn sending, a reply desk and booking. You approve the list and the copy, then take
-                the calls.</p>
-              <ul class="ticks boxed">
-                <li>Market mapping, enrichment and buying signals</li>
-                <li>AI-personalised copy per segment</li>
-                <li>Email and LinkedIn sequences on one cadence</li>
-                <li>Reply desk and booking, CRM synced live</li>
-              </ul>
-              <div class="pfoot"><span><span style="width:15px;height:15px"><svg viewBox="0 0 24 24" fill="none"
-                      stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                      <circle cx="9" cy="8" r="4" />
-                      <path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6" />
-                    </svg></span>Run by a GTM engineer</span><span><span style="width:15px;height:15px"><svg
-                      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                      <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
-                    </svg></span>Monday scorecard</span><a class="btn btn-white btn-sm" href="pricing.html#managed">View
-                  pricing<span class="ar"><svg viewBox="0 0 16 16">
-                      <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                        stroke-linecap="round" stroke-linejoin="round" />
-                    </svg></span></a></div>
-            </div>
-            <div class="card n svc-panel" data-panel="eng" hidden><span class="ico"><svg viewBox="0 0 24 24" fill="none"
-                  stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                  <circle cx="6" cy="6" r="2.5" />
-                  <circle cx="18" cy="18" r="2.5" />
-                  <path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5" />
-                </svg></span>
-              <div>
-                <h3>GTM engineering &amp; RevOps</h3>
-              </div>
-              <p class="tlc">Workflows that keep pipeline moving.</p>
-              <p style="color:var(--on-night-2)">CRM sync, reply agents, nurture, database reactivation, signal scoring
-                and reporting, built in Clay, n8n and your CRM so your own team can run them.</p>
-              <ul class="ticks boxed">
-                <li>Clay tables, scoring and signal monitors</li>
-                <li>Reply agents and routing in n8n</li>
-                <li>CRM sync, nurture and database reactivation</li>
-                <li>White-label delivery for agencies</li>
-              </ul>
-              <div class="pfoot"><span><span style="width:15px;height:15px"><svg viewBox="0 0 24 24" fill="none"
-                      stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                      <circle cx="9" cy="8" r="4" />
-                      <path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6" />
-                    </svg></span>Run by a GTM engineer</span><span><span style="width:15px;height:15px"><svg
-                      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                      <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
-                    </svg></span>Monday scorecard</span><a class="btn btn-white btn-sm"
-                  href="pricing.html#engineering">View pricing<span class="ar"><svg viewBox="0 0 16 16">
-                      <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                        stroke-linecap="round" stroke-linejoin="round" />
-                    </svg></span></a></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="frame">
-      <div class="block plat" style="background:#E9EDF3">
-        <div><span class="label"><b>05</b> The stack</span>
-          <h2 class="reveal-words" style="margin-top:18px">Every tool your outbound needs, run by one team.</h2>
-          <p class="lead" style="margin-top:18px">Every tool here is in use on live client programmes. The stack is
-            included in managed engagements, so you never pay for seats you do not need.</p>
-          <div style="margin-top:26px"><a class="btn btn-ink" href="tools.html">See the full tool stack<span
-                class="ar"><svg viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></a></div>
-        </div>
-        <div class="pgrid">
-          <div class="pcard"><img src="assets/tools/clay.png" alt="Clay" loading="lazy" width="72"
-              height="72"><b>Clay</b>
-            <p>The centre of most builds: research, enrichment, scoring.</p>
-          </div>
-          <div class="pcard"><img src="assets/tools/smartlead.png" alt="Smartlead" loading="lazy" width="72"
-              height="72"><b>Smartlead</b>
-            <p>Sequencing with inbox rotation across large estates.</p>
-          </div>
-          <div class="pcard"><img src="assets/tools/instantly.png" alt="Instantly" loading="lazy" width="72"
-              height="72"><b>Instantly</b>
-            <p>High-volume sending with unlimited warm-up.</p>
-          </div>
-          <div class="pcard"><img src="assets/tools/heyreach.png" alt="HeyReach" loading="lazy" width="72"
-              height="72"><b>HeyReach</b>
-            <p>LinkedIn touches synced with the email cadence.</p>
-          </div>
-          <div class="pcard n"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round">
-                <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
-              </svg></span><b style="font-size:19px">One Monday scorecard</b>
-            <p>Every channel reports into the same numbers, so volume moves to the lanes that book calls.</p>
-          </div>
-          <div class="pcard"><img src="assets/tools/emailbison.png" alt="EmailBison" loading="lazy" width="72"
-              height="72"><b>EmailBison</b>
-            <p>Self-hosted sending driven through its API.</p>
-          </div>
-          <div class="pcard"><img src="assets/tools/n8n.png" alt="n8n" loading="lazy" width="72" height="72"><b>n8n</b>
-            <p>Reply agents, CRM sync, Slack alerts.</p>
-          </div>
-          <div class="pcard"><img src="assets/tools/claude.png" alt="Claude" loading="lazy" width="72"
-              height="72"><b>Claude</b>
-            <p>Research, signal qualification and first drafts.</p>
-          </div><a class="pcard dash" href="tools.html"><span class="ico"><svg viewBox="0 0 24 24" fill="none"
-                stroke="currentColor" stroke-width="2">
-                <rect x="4" y="4" width="7" height="7" rx="1.5" />
-                <rect x="13" y="4" width="7" height="7" rx="1.5" />
-                <rect x="4" y="13" width="7" height="7" rx="1.5" />
-                <rect x="13" y="13" width="7" height="7" rx="1.5" />
-              </svg></span><b>8 layers, 40+ tools</b>
-            <p>Signal, enrichment, copy, execution, orchestration, CRM, content, analytics.</p>
-          </a>
-        </div>
-      </div>
-    </section>
-    <section class="sec" id="engine">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="l"><span class="label"><b>06</b> The engine</span>
-            <h2 class="reveal-words">Inside the Sparq Labs engine</h2>
-          </div>
-          <p class="lead">Four stages and the output they exist for. Honest timelines at every step: campaign launch in
-            three days after kickoff.</p>
-        </div>
-        <div data-tabs data-auto="6000">
-          <div class="tline" role="tablist"><span class="pg"></span><button class="tstep" type="button"
-              data-tab="map"><span class="d">1</span><span class="day">Day 1</span><b>Map</b><small>Offer, exclusions,
-                market map and the signals that matter</small></button><button class="tstep" type="button"
-              data-tab="prep"><span class="d">2</span><span class="day">Day 1</span><b>Prepare</b><small>Lookalike
-                domains and inboxes, authenticated and warming</small></button><button class="tstep" type="button"
-              data-tab="target"><span class="d">3</span><span class="day">Day 2</span><b>Target</b><small>Accounts
-                scored, contacts found and verified</small></button><button class="tstep" type="button"
-              data-tab="act"><span class="d">4</span><span class="day">Day 3</span><b>Activate</b><small>Email and
-                LinkedIn live, reply desk on shift</small></button><button class="tstep" type="button"
-              data-tab="meet"><span class="d">5</span><span class="day">Week 1+</span><b>Meetings</b><small>Calls on
-                your calendar, weekly reporting</small></button></div>
-          <div class="card n epanel" data-panel="map">
-            <div><span class="kick">01 · Map</span>
-              <h3>Pin down who buys and why now</h3>
-              <p>One kickoff call to agree your offer, exclusions and the success metric. Then we map your addressable
-                market from LinkedIn, company sites and niche sources, and decide which live signals actually matter for
-                your sale.</p>
-              <div class="caps"><span class="chip">Market map</span><span class="chip">Signal research</span><span
-                  class="chip">Success metric</span></div>
-              <div class="runs">Runs on <img src="assets/tools/clay.png" alt="Clay" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/claude.png" alt="Claude" loading="lazy" width="72" height="72"><img
-                  src="assets/tools/linkedin.png" alt="Sales Navigator" loading="lazy" width="72" height="72"><img
-                  src="assets/tools/ocean-io.png" alt="Ocean.io" loading="lazy" width="72" height="72"></div>
-            </div>
-            <div class="win">
-              <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">tam_map ·
-                  building</span><span class="r"><span class="typing"><i></i><i></i><i></i></span></span></div>
-              <div class="win-body">
-                <div class="rows">
-                  <div class="row">
-                    <div><b>B2B SaaS · 50–500</b><small>Funding + hiring</small></div><span class="fit"><span
-                        class="meter"><i style="width:94%"></i></span><span class="info">fit 94%</span></span>
-                  </div>
-                  <div class="row">
-                    <div><b>Marketing agencies</b><small>Ad spend ramp</small></div><span class="fit"><span
-                        class="meter"><i style="width:91%"></i></span><span class="info">fit 91%</span></span>
-                  </div>
-                  <div class="row">
-                    <div><b>IT services</b><small>New leader</small></div><span class="fit"><span class="meter"><i
-                          style="width:88%"></i></span><span class="info">fit 88%</span></span>
-                  </div>
-                  <div class="row">
-                    <div><b>Logistics operators</b><small>Expansion</small></div><span class="fit"><span
-                        class="meter"><i style="width:86%"></i></span><span class="info">fit 86%</span></span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="card n epanel" data-panel="prep" hidden>
-            <div><span class="kick">02 · Prepare</span>
-              <h3>Infrastructure that protects your domain</h3>
-              <p>Lookalike sending domains and inboxes in your name, authenticated and warming from day one. Your main
-                domain is never used for cold outreach.</p>
-              <div class="caps"><span class="chip">Domains + inboxes</span><span class="chip">SPF / DKIM /
-                  DMARC</span><span class="chip">Seed tests twice a week</span></div>
-              <div class="runs">Runs on <img src="assets/tools/smartlead.png" alt="Smartlead" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/instantly.png" alt="Instantly" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/emailbison.png" alt="EmailBison" loading="lazy" width="72"
-                  height="72"></div>
-            </div>
-            <div class="win">
-              <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">domain_health ·
-                  warming</span><span class="r"><span class="live">monitoring</span></span></div>
-              <div class="win-body">
-                <div class="rows">
-                  <div class="row"><b>getyourbrand.com</b><span class="fit"><span class="meter"><i
-                          style="width:96%"></i></span><span class="info">96%</span></span></div>
-                  <div class="row"><b>tryyourbrand.com</b><span class="fit"><span class="meter"><i
-                          style="width:94%"></i></span><span class="info">94%</span></span></div>
-                  <div class="row"><b>yourbrandhq.com</b><span class="fit"><span class="meter"><i
-                          style="width:88%"></i></span><span class="info">88%</span></span></div>
-                  <div class="row" style="border-color:rgba(245,193,107,.4);background:rgba(227,154,31,.08)"><b>Below
-                      85% placement</b><span class="wait">Pulled + replaced</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="card n epanel" data-panel="target" hidden>
-            <div><span class="kick">03 · Target</span>
-              <h3>Prospect with precision</h3>
-              <p>Accounts scored for fit and signal strength, then contacts found through a waterfall of data providers
-                and verified before they touch a sequencer. Bounces held under 1.5%.</p>
-              <div class="caps"><span class="chip">Clay workflows</span><span class="chip">Live signals</span><span
-                  class="chip">Enrichment waterfall</span></div>
-              <div class="runs">Runs on <img src="assets/tools/clay.png" alt="Clay" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/prospeo.png" alt="Prospeo" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/leadmagic.png" alt="LeadMagic" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/bettercontact.png" alt="BetterContact" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/trigify.png" alt="Trigify" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/rb2b.png" alt="RB2B" loading="lazy" width="72" height="72"></div>
-            </div>
-            <div class="win">
-              <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">lead_list ·
-                  enriching</span><span class="r"><span class="ok">1,842 verified</span></span></div>
-              <div class="win-body">
-                <div class="rows">
-                  <div class="row"><b>Head of Revenue · SaaS</b><span class="tag funding">Series A</span><span
-                      class="ok">✓ valid</span></div>
-                  <div class="row"><b>VP Sales · logistics</b><span class="tag job_change">New in role</span><span
-                      class="ok">✓ valid</span></div>
-                  <div class="row"><b>Founder · agency</b><span class="tag hiring">Hiring SDRs</span><span class="ok">✓
-                      valid</span></div>
-                  <div class="row"><b>COO · fintech</b><span class="tag tech_stack">CRM switch</span><span class="ok">✓
-                      valid</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="card n epanel" data-panel="act" hidden>
-            <div><span class="kick">04 · Activate</span>
-              <h3>Outreach that reads like a hand-typed note</h3>
-              <p>One relevant angle per segment: a trigger, a pain point and a soft ask. Plain-text email with LinkedIn
-                touches on the same cadence. Every reply is classified, and positives are answered in under two minutes.
-              </p>
-              <div class="caps"><span class="chip">Email sequences</span><span class="chip">LinkedIn touches</span><span
-                  class="chip">Reply desk</span><span class="chip">AI voice where it fits</span></div>
-              <div class="runs">Runs on <img src="assets/tools/smartlead.png" alt="Smartlead" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/heyreach.png" alt="HeyReach" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/claude.png" alt="Claude" loading="lazy" width="72" height="72"><img
-                  src="assets/tools/n8n.png" alt="n8n" loading="lazy" width="72" height="72"><img
-                  src="assets/tools/vapi.png" alt="Vapi" loading="lazy" width="72" height="72"></div>
-            </div>
-            <div class="win">
-              <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">inbox · reply
-                  desk</span><span class="r"><span class="ok">replied in 1m 12s</span></span></div>
-              <div class="win-body">
-                <div class="rows">
-                  <div class="mail">
-                    <div class="from"><span>VP Sales · B2B SaaS · US</span><span class="tag intent">meeting
-                        request</span></div><b>Re: the 4 SDR roles</b>
-                    <p>Timing is good, we are scoping this now. Tuesday 3pm works, send the invite.</p>
-                  </div>
-                  <div class="row"><b>Calendar invite</b><span class="ok">✓ sent · CRM updated</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="card n epanel" data-panel="meet" hidden>
-            <div><span class="kick">Output · Meetings</span>
-              <h3>Qualified calls on your calendar</h3>
-              <p>Meetings land on your calendar and in your CRM. You get a Monday scorecard, a Friday health score and a
-                weekly review, and the lanes that book calls keep their volume while new angles prove themselves in
-                small tests.</p>
-              <div class="caps"><span class="chip">Booked meetings</span><span class="chip">Weekly reporting</span><span
-                  class="chip">Compounding pipeline</span></div>
-              <div class="runs">Runs on <img src="assets/tools/hubspot.png" alt="HubSpot" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/gohighlevel.png" alt="GoHighLevel" loading="lazy" width="72"
-                  height="72"><img src="assets/tools/slack.png" alt="Slack" loading="lazy" width="72" height="72"></div>
-            </div>
-            <div class="win">
-              <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">your_calendar · next
-                  week</span><span class="r"><span class="info">7 booked</span></span></div>
-              <div class="win-body">
-                <div class="cal">
-                  <div><b>MON</b><i>SaaS demo</i></div>
-                  <div><b>TUE</b><i>Agency demo</i><i>Fintech strategy</i></div>
-                  <div><b>WED</b><i>Logistics demo</i></div>
-                  <div><b>THU</b><i>SaaS strategy</i><i>IT demo</i></div>
-                  <div><b>FRI</b><i class="rv2">Weekly review</i></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="card stagecard rv" data-tabs>
-          <div class="hd">
-            <div><span class="label">Built for your stage</span>
-              <h3 style="margin-top:8px">Whether you are finding your first pipeline or scaling a proven one</h3>
-            </div>
-            <div class="seg" role="tablist"><button type="button" data-tab="grow">Growing teams</button><button
-                type="button" data-tab="ent">Enterprise</button><button type="button"
-                data-tab="agency">Agencies</button></div>
-          </div>
-          <div class="stage" data-panel="grow">
-            <div><span class="label">For growing B2B teams</span>
-              <h4 style="margin-top:12px">Pipeline before you build a sales team</h4>
-              <p class="lead">For companies that need qualified meetings now, not months of hiring and ramping an SDR
-                desk. We run the whole engine and book from real buying signals.</p>
-              <div class="sstats">
-                <div><b>3 days</b><span>kickoff to campaign launch</span></div>
-                <div><b>10K+</b><span>emails a day of capacity</span></div>
-                <div><b>&lt;2 min</b><span>first reply to positives</span></div>
-              </div>
-              <ul class="ticks">
-                <li>A full outbound engine and operators, no SDR hire</li>
-                <li>Every touch triggered by a live buying signal</li>
-                <li>Founder-led positioning that sounds like you</li>
-              </ul><a class="btn btn-ink" href="#book">Book a call<span class="ar"><svg viewBox="0 0 16 16">
-                    <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                  </svg></span></a>
-            </div>
-            <div class="win">
-              <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">launch_status · day
-                  3</span><span class="r"><span class="live">live</span></span></div>
-              <div class="win-body">
-                <div class="rows">
-                  <div class="row"><b>Sending domains</b><span class="ok">✓ authenticated · day 1</span></div>
-                  <div class="row"><b>List approved</b><span class="ok">✓ 2,140 verified · day 2</span></div>
-                  <div class="row"><b>Copy approved</b><span class="ok">✓ 3 segments · day 2</span></div>
-                  <div class="row"><b>Inbox placement</b><span class="fit"><span class="meter"><i
-                          style="width:94%"></i></span><span class="info">94%</span></span></div>
-                  <div class="row"><b>First sends</b><span class="info">Live · day 3</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="stage" data-panel="ent" hidden>
-            <div><span class="label">For enterprise</span>
-              <h4 style="margin-top:12px">Signal research on the accounts you already named</h4>
-              <p class="lead">Your reps get the reason to call, the buying committee and verified contacts, routed into
-                the CRM they already work in.</p>
-              <div class="sstats">
-                <div><b>Live</b><span>CRM sync, no manual updates</span></div>
-                <div><b>Weekly</b><span>scorecard and business review</span></div>
-              </div>
-              <ul class="ticks">
-                <li>Signal research on your named target accounts</li>
-                <li>Buying-committee mapping and verified contacts</li>
-                <li>Workflows built in your CRM, documented for your team</li>
-              </ul><a class="btn btn-ink" href="#book">Book a strategy call<span class="ar"><svg viewBox="0 0 16 16">
-                    <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                  </svg></span></a>
-            </div>
-            <div class="win">
-              <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">named_accounts · this
-                  week</span><span class="r"><span class="info">4 routed</span></span></div>
-              <div class="win-body">
-                <div class="rows">
-                  <div class="row"><b>Account A · pharma</b><span class="tag job_change">New CCO</span></div>
-                  <div class="row"><b>Account B · logistics</b><span class="tag hiring">Hiring 12 ops roles</span></div>
-                  <div class="row"><b>Account C · fintech</b><span class="tag tech_stack">Vendor review</span></div>
-                  <div class="row"><b>Account D · SaaS</b><span class="tag intent">Pricing page ×3</span></div>
-                  <div class="row"><b>Routed to reps</b><span class="ok">4 of 4 · in CRM</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="stage" data-panel="agency" hidden>
-            <div><span class="label">For agencies</span>
-              <h4 style="margin-top:12px">Outbound delivered under your brand</h4>
-              <p class="lead">Campaign builds, lead sourcing and reply handling for your clients, with client-ready
-                strategy documents in your branding.</p>
-              <div class="sstats">
-                <div><b>Shared</b><span>Slack and weekly scrum</span></div>
-                <div><b>Ongoing</b><span>lead sourcing and launches</span></div>
-              </div>
-              <ul class="ticks">
-                <li>Campaign builds delivered under your brand</li>
-                <li>Client-ready GTM strategy documents</li>
-                <li>Infrastructure and reply handling handled for you</li>
-              </ul><a class="btn btn-ink" href="#book">Talk partnerships<span class="ar"><svg viewBox="0 0 16 16">
-                    <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                  </svg></span></a>
-            </div>
-            <div class="win">
-              <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">partner_workspace ·
-                  clients</span><span class="r"><span class="info">4 clients</span></span></div>
-              <div class="win-body">
-                <div class="rows">
-                  <div class="row"><b>Client 1 · SaaS</b><span class="ok">Live</span></div>
-                  <div class="row"><b>Client 2 · services</b><span class="ok">Live</span></div>
-                  <div class="row"><b>Client 3 · fintech</b><span class="wait">Copy review</span></div>
-                  <div class="row"><b>Client 4 · recruitment</b><span class="info">List build</span></div>
-                  <div class="row"><b>Strategy doc</b><span class="ok">✓ your branding</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="block dark flow rv" style="margin-top:14px">
-          <div class="gridlines"></div>
-          <div style="position:relative">
-            <h3>Infrastructure that protects your domain, not just your sends</h3>
-            <p>Outbound runs on separate lookalike domains, never your main one. Each is authenticated, warmed and
-              seed-tested twice a week. A domain that drops below 85% inbox placement is pulled and replaced.</p>
-          </div>
-          <div class="fcols" style="position:relative">
-            <div class="fcol"><span class="h">Your main domain</span>
-              <div class="it x"><i></i>yourbrand.com</div>
-              <div class="it"><i></i>Never used for cold</div>
-            </div>
-            <span class="farrow" aria-hidden="true"></span>
-            <div class="fcol mid"><span class="h"><svg viewBox="0 0 486 626" aria-hidden="true">
-                  <path fill="#2E77FC"
-                    d="M113.9 372.4C85.0 367.2 56.8 348.5 41.2 324.2C21.9 294.0 18.4 258.1 31.1 219.8C34.9 208.3 45.9 185.5 53.5 173.5C88.4 118.4 145.4 74.6 221.1 44.7C261.1 28.8 305.8 16.8 357.0 8.1C396.3 1.4 421.1 -0.9 433.8 0.9C459.0 4.6 475.3 16.5 482.6 36.4C490.4 57.9 482.7 82.9 464.0 97.1C456.3 102.9 448.6 106.7 427.6 115.1C398.2 126.9 377.7 140.6 345.6 169.9C313.4 199.3 282.6 236.8 247.8 289.0C238.4 303.0 227.9 318.1 224.5 322.5C196.4 358.5 168.5 374.1 133.0 373.9C126.7 373.9 118.1 373.2 113.9 372.4Z" />
-                  <path fill="#24BBBB"
-                    d="M52.5 625.0C23.7 620.4 4.4 603.0 0.8 578.5C-2.4 556.1 10.0 533.5 31.5 522.3C35.9 520.0 48.3 515.2 59.0 511.5C86.9 502.0 104.8 492.5 129.3 474.1C171.4 442.5 208.0 404.2 250.8 347.0C279.0 309.2 291.3 296.2 310.4 283.8C328.0 272.5 346.1 267.5 367.0 268.3C381.4 268.9 390.5 270.6 403.0 275.4C428.7 285.0 449.7 304.3 462.0 329.5C474.4 354.7 476.8 381.1 469.5 409.4C460.1 445.5 433.0 486.6 398.1 517.8C343.7 566.2 267.7 598.8 171.5 614.9C124.1 622.8 68.8 627.5 52.5 625.0Z" />
-                </svg> Sparq sending layer</span>
-              <div class="it"><i></i>Lookalike domains + inboxes</div>
-              <div class="it"><i></i>SPF · DKIM · DMARC</div>
-              <div class="it"><i></i>Seed tests twice a week</div>
-            </div>
-            <span class="farrow" aria-hidden="true"></span>
-            <div class="fcol"><span class="h">The buyer's inbox</span>
-              <div class="it"><i></i>Placement ≥ 85%</div>
-              <div class="it"><i></i>Bounces &lt; 1.5%</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="frame">
-      <div class="block blueblk"><span class="glow"></span>
-        <div style="position:relative"><span class="label"><b>07</b> Prefer to build it yourself?</span>
-          <h2 style="margin-top:18px">Learn the system at GTME.School</h2>
-          <p class="lead" style="margin-top:18px">Our education brand teaches the same engine we run for clients: Clay
-            workflows, enrichment waterfalls, sending infrastructure, signal research and AI-written copy. Built for
-            founders and operators who want to run outbound in-house.</p>
-          <p class="mono" style="margin-top:22px;color:rgba(255,255,255,.75)">Taught on</p>
-          <div class="caps" style="margin-top:10px"><span class="chip">Clay</span><span
-              class="chip">Smartlead</span><span class="chip">n8n</span><span class="chip">Claude</span></div>
-          <div class="btn-row" style="display:flex;gap:10px;flex-wrap:wrap;margin-top:26px"><a class="btn btn-ink"
-              href="https://gtme.school" target="_blank" rel="noopener">Explore GTME.School<span class="ar"><svg
-                  viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></a><a class="btn btn-line n" href="#book">Book a fit call</a></div>
-        </div>
-        <div class="float-ui"><span class="fl a"><span class="live">live</span> Live build · this week</span>
-          <div class="win">
-            <div class="win-bar"><span class="dots"><i></i><i></i><i></i></span><span class="t">gtme.school · cohort
-                build</span><span class="r"><span class="info">module 3 / 6</span></span></div>
-            <div class="win-body">
-              <div class="rows">
-                <div class="row"><b>Clay table: signal scoring</b><span class="ok">✓ built</span></div>
-                <div class="row"><b>Enrichment waterfall</b><span class="ok">✓ built</span></div>
-                <div class="row"><b>Sending infrastructure</b><span class="wait">in progress</span></div>
-                <div class="row"><b>AI-written first lines</b><span class="info">next</span></div>
-              </div>
-            </div>
-          </div>
-          <span class="fl b">✦ Real client playbooks</span>
-        </div>
-      </div>
-    </section>
-    <section class="wrap">
-      <div class="steps4">
-        <div class="card lift step4 rv">
-          <div class="hd"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="3" y="4" width="18" height="12" rx="2" />
-                <path d="M8 20h8M12 16v4" />
-              </svg></span><span>01</span></div>
-          <h3>Live builds</h3>
-          <p>Hands-on sessions where you build a working outbound engine, not slides.</p>
-        </div>
-        <div class="card lift step4 rv d1">
-          <div class="hd"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linecap="round">
-                <circle cx="9" cy="8" r="4" />
-                <path d="M2 21a7 7 0 0 1 14 0M19 8v6M16 11h6" />
-              </svg></span><span>02</span></div>
-          <h3>GTME Launchpad</h3>
-          <p>A community and Bengaluru meetup series for GTM engineers.</p>
-        </div>
-        <div class="card lift step4 rv d2">
-          <div class="hd"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                stroke-linejoin="round">
-                <path d="M12 3l9 5-9 5-9-5 9-5z" />
-                <path d="M3 13l9 5 9-5" />
-              </svg></span><span>03</span></div>
-          <h3>Real client playbooks</h3>
-          <p>The workflows, prompts and checks we use on live campaigns.</p>
-        </div>
-      </div>
-    </section>
-    <section class="sec frame" style="padding-top:14px">
-      <div class="block dark spot hub" data-tabs data-auto="5000">
-        <div class="gridlines"></div>
-        <div class="sec-head" style="position:relative">
-          <div class="l"><span class="label"><b>08</b> GTM engineering</span>
-            <h2 class="reveal-words">The workflows behind the daily checks</h2>
-          </div>
-          <p class="lead">A GTM engineer makes every call. These do the watching, scoring and routing, built in Clay,
-            n8n and your CRM.</p>
-        </div>
-        <div class="hub-grid"><svg class="hub-svg" aria-hidden="true"></svg>
-          <div class="hub-side"><button class="hnode" type="button" data-tab="clay"><span class="ico"><svg
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                  <rect x="4" y="4" width="7" height="7" rx="1.5" />
-                  <rect x="13" y="4" width="7" height="7" rx="1.5" />
-                  <rect x="4" y="13" width="7" height="7" rx="1.5" />
-                  <rect x="13" y="13" width="7" height="7" rx="1.5" />
-                </svg></span><span><b>Clay tables</b><small>Account scoring</small></span><span
-                class="ix">01</span></button><button class="hnode" type="button" data-tab="sig"><span class="ico"><svg
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                  stroke-linejoin="round">
-                  <path d="M2.5 12h4l2.5-6 4 12 3-8 1.5 2h4" />
-                </svg></span><span><b>Signal monitors</b><small>Buying intent</small></span><span
-                class="ix">02</span></button><button class="hnode" type="button" data-tab="enr"><span class="ico"><svg
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
-                  <path d="M3 5h18l-7 8v6l-4 2v-8z" />
-                </svg></span><span><b>Waterfall enrichment</b><small>Verified contacts</small></span><span
-                class="ix">03</span></button></div>
-          <div class="hub-core">
-            <div class="hpanel" data-panel="clay">
-              <div class="hd"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2">
-                    <rect x="4" y="4" width="7" height="7" rx="1.5" />
-                    <rect x="13" y="4" width="7" height="7" rx="1.5" />
-                    <rect x="4" y="13" width="7" height="7" rx="1.5" />
-                    <rect x="13" y="13" width="7" height="7" rx="1.5" />
-                  </svg></span><span>RUNNING · 01 / 06</span></div>
-              <h3>Clay tables</h3>
-              <p>Accounts scored for fit and signal strength before anyone is contacted.</p>
-              <div class="scr">
-                <div class="rows">
-                  <div class="row"><b>Account research and AI research agents</b><span class="ok">✓</span></div>
-                  <div class="row"><b>Fit + signal scoring in one table</b><span class="ok">✓</span></div>
-                </div>
-                <div class="runs" style="margin-top:12px">Runs on <img src="assets/tools/clay.png" alt="Clay"
-                    loading="lazy" width="72" height="72"></div>
-              </div>
-              <div class="tlist">
-                <div>Account research and AI research agents</div>
-                <div>Fit + signal scoring in one table</div>
-                <div>Signal monitors that refresh lists</div>
-              </div>
-            </div>
-            <div class="hpanel" data-panel="sig" hidden>
-              <div class="hd"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M2.5 12h4l2.5-6 4 12 3-8 1.5 2h4" />
-                  </svg></span><span>RUNNING · 02 / 06</span></div>
-              <h3>Signal monitors</h3>
-              <p>Funding, hiring, job changes, tech switches and website visits, watched every day.</p>
-              <div class="scr">
-                <div class="rows">
-                  <div class="row"><b>Trigify for social engagement signals</b><span class="ok">✓</span></div>
-                  <div class="row"><b>RB2B for website visitor identification</b><span class="ok">✓</span></div>
-                </div>
-                <div class="runs" style="margin-top:12px">Runs on <img src="assets/tools/trigify.png" alt="Trigify"
-                    loading="lazy" width="72" height="72"></div>
-              </div>
-              <div class="tlist">
-                <div>Trigify for social engagement signals</div>
-                <div>RB2B for website visitor identification</div>
-                <div>Hiring and leadership-change tracking</div>
-              </div>
-            </div>
-            <div class="hpanel" data-panel="enr" hidden>
-              <div class="hd"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linejoin="round">
-                    <path d="M3 5h18l-7 8v6l-4 2v-8z" />
-                  </svg></span><span>RUNNING · 03 / 06</span></div>
-              <h3>Waterfall enrichment</h3>
-              <p>Contacts found through a waterfall of providers and verified before they touch a sequencer.</p>
-              <div class="scr">
-                <div class="rows">
-                  <div class="row"><b>Prospeo, LeadMagic, BetterContact in order</b><span class="ok">✓</span></div>
-                  <div class="row"><b>Verification step on every contact</b><span class="ok">✓</span></div>
-                </div>
-                <div class="runs" style="margin-top:12px">Runs on <img src="assets/tools/prospeo.png" alt="Prospeo"
-                    loading="lazy" width="72" height="72"></div>
-              </div>
-              <div class="tlist">
-                <div>Prospeo, LeadMagic, BetterContact in order</div>
-                <div>Verification step on every contact</div>
-                <div>Bounces held under 1.5%</div>
-              </div>
-            </div>
-            <div class="hpanel" data-panel="reply" hidden>
-              <div class="hd"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linejoin="round">
-                    <path d="M3 13h5l2 3h4l2-3h5" />
-                    <path d="M5 5h14l2 8v6H3v-6z" />
-                  </svg></span><span>LIVE · ON SHIFT · 04 / 06</span></div>
-              <h3>Reply desk</h3>
-              <p>Every reply classified and timestamped; positives answered in under two minutes, on shift 09:00 to
-                01:00 IST.</p>
-              <div class="scr">
-                <div class="mail">
-                  <div class="from"><span>VP Sales · B2B SaaS</span><span class="ok">1m 12s</span></div><b>Re: the 4 SDR
-                    roles</b>
-                  <p>Tuesday 3pm works, send the invite.</p>
-                </div>
-                <div class="runs" style="margin-top:12px">Runs on <img src="assets/tools/n8n.png" alt="n8n"
-                    loading="lazy" width="72" height="72"></div>
-              </div>
-              <div class="tlist">
-                <div>n8n reply agent classifies every reply</div>
-                <div>A person on the thread within 15 minutes</div>
-                <div>Not-now replies nurtured, not dropped</div>
-              </div>
-            </div>
-            <div class="hpanel" data-panel="crm" hidden>
-              <div class="hd"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round">
-                    <circle cx="6" cy="6" r="2.5" />
-                    <circle cx="18" cy="18" r="2.5" />
-                    <path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5" />
-                  </svg></span><span>RUNNING · 05 / 06</span></div>
-              <h3>CRM sync</h3>
-              <p>Meetings, replies and lifecycle stages land in your CRM automatically.</p>
-              <div class="scr">
-                <div class="rows">
-                  <div class="row"><b>HubSpot and GoHighLevel sync</b><span class="ok">✓</span></div>
-                  <div class="row"><b>Nurture and database reactivation</b><span class="ok">✓</span></div>
-                </div>
-                <div class="runs" style="margin-top:12px">Runs on <img src="assets/tools/hubspot.png" alt="HubSpot"
-                    loading="lazy" width="72" height="72"></div>
-              </div>
-              <div class="tlist">
-                <div>HubSpot and GoHighLevel sync</div>
-                <div>Nurture and database reactivation</div>
-                <div>Pre-call briefs for every booked call</div>
-              </div>
-            </div>
-            <div class="hpanel" data-panel="score" hidden>
-              <div class="hd"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                    stroke-width="2" stroke-linecap="round">
-                    <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
-                  </svg></span><span>RUNNING · 06 / 06</span></div>
-              <h3>Monday scorecard</h3>
-              <p>A Monday scorecard, a Friday health score and a weekly review with the GTM engineer who owns your
-                account.</p>
-              <div class="scr">
-                <div class="rows">
-                  <div class="row"><b>Lane-by-lane booked calls</b><span class="ok">✓</span></div>
-                  <div class="row"><b>Domain and inbox health score</b><span class="ok">✓</span></div>
-                </div>
-                <div class="runs" style="margin-top:12px">Runs on <img src="assets/tools/slack.png" alt="Slack"
-                    loading="lazy" width="72" height="72"></div>
-              </div>
-              <div class="tlist">
-                <div>Lane-by-lane booked calls</div>
-                <div>Domain and inbox health score</div>
-                <div>Slack alerts when something drops</div>
-              </div>
-            </div>
-          </div>
-          <div class="hub-side"><button class="hnode" type="button" data-tab="reply"><span class="ico"><svg
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
-                  <path d="M3 13h5l2 3h4l2-3h5" />
-                  <path d="M5 5h14l2 8v6H3v-6z" />
-                </svg></span><span><b>Reply desk</b><small>Positives in &lt;2 min</small></span><span
-                class="ix">04</span></button><button class="hnode" type="button" data-tab="crm"><span class="ico"><svg
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                  <circle cx="6" cy="6" r="2.5" />
-                  <circle cx="18" cy="18" r="2.5" />
-                  <path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5" />
-                </svg></span><span><b>CRM sync</b><small>No manual updates</small></span><span
-                class="ix">05</span></button><button class="hnode" type="button" data-tab="score"><span class="ico"><svg
-                  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-                  <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />
-                </svg></span><span><b>Monday scorecard</b><small>Weekly reporting</small></span><span
-                class="ix">06</span></button></div>
-        </div>
-      </div>
-    </section>
-    <section class="sec" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="l"><span class="label"><b>09</b> The difference</span>
-            <h2 class="reveal-words">A typical agency vs Sparq Labs</h2>
-          </div>
-          <p class="lead">Most outbound agencies run the same playbook. Here is where we split from it.</p>
-        </div>
-        <div class="diff" data-tabs data-auto="4000">
-          <div class="card n score rv">
-            <div class="hd"><svg viewBox="0 0 486 626" aria-hidden="true">
-                <path fill="#2E77FC"
-                  d="M113.9 372.4C85.0 367.2 56.8 348.5 41.2 324.2C21.9 294.0 18.4 258.1 31.1 219.8C34.9 208.3 45.9 185.5 53.5 173.5C88.4 118.4 145.4 74.6 221.1 44.7C261.1 28.8 305.8 16.8 357.0 8.1C396.3 1.4 421.1 -0.9 433.8 0.9C459.0 4.6 475.3 16.5 482.6 36.4C490.4 57.9 482.7 82.9 464.0 97.1C456.3 102.9 448.6 106.7 427.6 115.1C398.2 126.9 377.7 140.6 345.6 169.9C313.4 199.3 282.6 236.8 247.8 289.0C238.4 303.0 227.9 318.1 224.5 322.5C196.4 358.5 168.5 374.1 133.0 373.9C126.7 373.9 118.1 373.2 113.9 372.4Z" />
-                <path fill="#24BBBB"
-                  d="M52.5 625.0C23.7 620.4 4.4 603.0 0.8 578.5C-2.4 556.1 10.0 533.5 31.5 522.3C35.9 520.0 48.3 515.2 59.0 511.5C86.9 502.0 104.8 492.5 129.3 474.1C171.4 442.5 208.0 404.2 250.8 347.0C279.0 309.2 291.3 296.2 310.4 283.8C328.0 272.5 346.1 267.5 367.0 268.3C381.4 268.9 390.5 270.6 403.0 275.4C428.7 285.0 449.7 304.3 462.0 329.5C474.4 354.7 476.8 381.1 469.5 409.4C460.1 445.5 433.0 486.6 398.1 517.8C343.7 566.2 267.7 598.8 171.5 614.9C124.1 622.8 68.8 627.5 52.5 625.0Z" />
-              </svg> Sparq Labs · operating model</div>
-            <div class="big"><span class="num">3</span><span>days from kickoff to campaign launch</span></div>
-            <div class="dots-grid" data-on="34" aria-hidden="true">
-              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-            </div>
-            <div class="row3">
-              <div><b>&lt;2 min</b><span>first reply to positives</span></div>
-              <div><b>6 max</b><span>accounts per engineer</span></div>
-              <div><b>At cost</b><span>infrastructure, itemised</span></div>
-            </div>
-            <a class="btn btn-blue btn-sm" href="#book">Book a strategy call<span class="ar"><svg viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></a>
-          </div>
-          <div class="themes"><span class="hint"><span style="width:14px;height:14px"><svg viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span>Pick a line to compare</span><button class="th" type="button" data-tab="d0"><span
-                class="ix">01</span><b>Lists</b><span class="pill">signals</span><span class="more"><s>Typical agency:
-                  Blasts a purchased list until it runs dry.</s><br>Sparq Labs: Lists rebuilt from <b>live buying
-                  signals</b>.</span></button><button class="th" type="button" data-tab="d1"><span
-                class="ix">02</span><b>Costs</b><span class="pill">at cost</span><span class="more"><s>Typical agency:
-                  Tool and inbox costs marked up inside the retainer.</s><br>Sparq Labs: Infrastructure <b>billed at
-                  cost</b>, itemised on every invoice.</span></button><button class="th" type="button"
-              data-tab="d2"><span class="ix">03</span><b>Speed</b><span class="pill">3 days</span><span
-                class="more"><s>Typical agency: Several weeks before the first send.</s><br>Sparq Labs: <b>Campaign
-                  launch in 3 days</b> after kickoff.</span></button><button class="th" type="button"
-              data-tab="d3"><span class="ix">04</span><b>Replies</b><span class="pill">&lt;2 min</span><span
-                class="more"><s>Typical agency: Replies answered in business hours.</s><br>Sparq Labs: Positive replies
-                answered in <b>under 2 minutes</b>.</span></button><button class="th" type="button" data-tab="d4"><span
-                class="ix">05</span><b>Owner</b><span class="pill">6 max</span><span class="more"><s>Typical agency: A
-                  junior account manager runs your campaigns.</s><br>Sparq Labs: A <b>GTM engineer</b> owns your
-                account, six accounts max.</span></button><button class="th" type="button" data-tab="d5"><span
-                class="ix">06</span><b>Reporting</b><span class="pill">weekly</span><span class="more"><s>Typical
-                  agency: A monthly PDF report and little else.</s><br>Sparq Labs: <b>Monday scorecard</b>, Friday
-                health score, CRM synced live.</span></button></div>
-        </div>
-      </div>
-    </section>
-    <section class="sec" id="about" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="l"><span class="label"><b>10</b> The founder</span>
-            <h2 class="reveal-words">Run by a GTM engineer, not an account manager</h2>
-          </div>
-          <p class="lead">You work with a small senior team: one GTM engineer who owns your account end to end, a reply
-            desk on shift from 09:00 to 01:00 IST, and Nish on the numbers every week.</p>
-        </div>
-        <div class="founder">
-          <div class="card n fq rv"><span class="qm"><svg viewBox="0 0 54 40" fill="currentColor">
-                <path
-                  d="M0 40V22C0 9.5 6 2 18 0l2 5c-6.5 2-9.8 6-10 12h9v23zm32 0V22C32 9.5 38 2 50 0l2 5c-6.5 2-9.8 6-10 12h9v23z" />
-              </svg></span>
-            <blockquote>I started Sparq Labs after three years of building outbound systems. <em>I'm still in every
-                client's Monday review.</em></blockquote>
-            <div class="who"><img src="assets/nish-avatar.jpg" alt="">
-              <div><b>Nishkarsh Agarwal</b><span>Founder &amp; Head of GTM Engineering · Clay Certified Expert</span>
-              </div><span class="tg">Nish to most people</span>
-            </div>
-          </div>
-          <div class="card fphoto rv d1"><img src="assets/founder.jpg" alt="Nishkarsh Agarwal, founder of Sparq Labs"
-              width="960" height="960"><span class="tagtop"><img src="assets/badges/clay-expert.png" alt="">Clay Cup
-              2026 · Top 3, India</span>
-            <div class="ov"><b>Nishkarsh Agarwal</b><span>Founder &amp; Head of GTM Engineering · Sparq Labs,
-                Bengaluru</span>
-              <div class="rw"><span class="live">in Monday review</span><a
-                  href="https://www.linkedin.com/company/sparqai/" target="_blank" rel="noopener">LinkedIn →</a></div>
-            </div>
-          </div>
-        </div>
-        <div class="fstory">
-          <div class="card fs rv"><span class="mono">Before Sparq</span>
-            <p>Built outbound with <b>Vertical GTM</b>, <b>C17 Lab</b> and <b>OpenBorder</b>: Clay workflows, enrichment
-              automation and sending infrastructure for B2B teams.</p>
-          </div>
-          <div class="card fs rv d1"><span class="mono">Recognition</span>
-            <p>A <b>Clay Cup 2026 Top 3 finalist representing India</b>, a Clay Certified Expert and an Instantly
-              Certified Expert.</p>
-          </div>
-          <div class="card fs rv d2"><span class="mono">Community</span>
-            <p>Runs <b>GTME Launchpad</b>, a community and meetup series for GTM engineers in Bengaluru, and teaches the
-              system at GTME.School.</p>
-          </div>
-        </div>
-        <div class="fnums">
-          <div class="card fnum rv">
-            <div class="num">400+</div><span>inboxes across 130+ domains in our sending estate</span>
-          </div>
-          <div class="card b fnum rv d1">
-            <div class="num">4 markets</div><span>India, the US, the UK and the GCC</span>
-          </div>
-          <div class="card fnum rv d2">
-            <div class="num">6 max</div><span>accounts per GTM engineer</span>
-          </div>
-          <div class="card n fnum rv d3">
-            <div class="num">2 offices</div><span>Bengaluru and Dubai</span>
-          </div>
-        </div>
-        <div style="margin-top:22px"><a class="btn btn-ink" href="#book">Talk to Nish<span class="ar"><svg
-                viewBox="0 0 16 16">
-                <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" />
-              </svg></span></a></div>
-      </div>
-    </section>
-    <section class="sec" id="credentials" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head one">
-          <div class="l"><span class="label">Credentials</span>
-            <h2 class="reveal-words">Certified on the tools that power modern GTM</h2>
-          </div>
-        </div>
-        <div class="creds">
-          <div class="card lift cred rv"><span class="seal"><img src="assets/badges/clay-expert.png"
-                alt=""></span><b>Clay Certified Expert</b><span>Clay</span></div>
-          <div class="card lift cred rv"><span class="seal"><img src="assets/tools/instantly.png"
-                alt=""></span><b>Instantly Certified Expert</b><span>Instantly</span></div>
-          <div class="card lift cred rv"><span class="seal"><img src="assets/badges/salesforce-cpq.png"
-                alt=""></span><b>Certified CPQ Specialist</b><span>Salesforce</span></div>
-          <div class="card lift cred rv"><span class="seal"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor"
-                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M6 3h8v4a4 4 0 0 1-8 0V3zM10 11v3M7 17h6M8 14h4" />
-              </svg></span><b>Clay Cup 2026</b><span>Top 3 finalist · India</span></div>
-          <div class="card lift cred rv"><span class="seal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z" />
-              </svg></span><b>Indirect CSP Reseller</b><span>Microsoft</span></div>
-        </div>
-      </div>
-    </section>
-    <section class="sec" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head">
-          <div class="l"><span class="label">From the blog</span>
-            <h2 class="reveal-words">Playbooks from live campaigns</h2>
-          </div>
-          <div style="display:grid;gap:16px;justify-items:start">
-            <p class="lead">Deliverability, enrichment, signals and reply handling, written from the programmes we run.
-            </p><a class="btn btn-white btn-sm" href="blog.html">Read all posts<span class="ar"><svg
-                  viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></a>
-          </div>
-        </div>
-        <div class="posts"><a class="card lift post rv" href="post-cold-email-inbox-math.html"><span class="notch"
-              aria-hidden="true"><span><svg viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span>
-            <div class="cover"><canvas data-seed="11" aria-hidden="true"></canvas><span
-                class="chip">Deliverability</span></div>
-            <div class="body"><span class="meta">Oct 20, 2026 · 6 min</span>
-              <h3>How many inboxes do you actually need for cold email?</h3>
-              <p>The sending math we use to size domains and inboxes for a programme, and why the answer is almost
-                always more inboxes sending less.</p><span class="more">Read the post →</span>
-            </div>
-          </a><a class="card lift post rv" href="post-rebuild-the-list-not-the-copy.html"><span class="notch"
-              aria-hidden="true"><span><svg viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span>
-            <div class="cover"><canvas data-seed="29" aria-hidden="true"></canvas><span class="chip">Campaigns</span>
-            </div>
-            <div class="body"><span class="meta">Oct 14, 2026 · 5 min</span>
-              <h3>When a winning campaign stops working, rebuild the list before the copy</h3>
-              <p>A proven message started to stall. We left the copy alone, rebuilt the list, and the campaign went back
-                to producing opportunities.</p><span class="more">Read the post →</span>
-            </div>
-          </a><a class="card lift post rv" href="post-buying-signals-that-book-meetings.html"><span class="notch"
-              aria-hidden="true"><span><svg viewBox="0 0 16 16">
-                  <path d="M5 11l6-6M6 5h5v5" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></span>
-            <div class="cover"><canvas data-seed="53" aria-hidden="true"></canvas><span class="chip">Signals</span>
-            </div>
-            <div class="body"><span class="meta">Oct 7, 2026 · 7 min</span>
-              <h3>The buying signals we actually build campaigns on</h3>
-              <p>Funding, leadership changes, hiring, tech switches, expansion and first-party intent: which signals are
-                worth a campaign and how we score them.</p><span class="more">Read the post →</span>
-            </div>
-          </a></div>
-      </div>
-    </section>
-    <section class="sec" id="book" style="padding-top:0">
-      <div class="wrap">
-        <div class="sec-head center"><span class="label">Book your free strategy call</span>
-          <h2 class="reveal-words">Pick a time that works for you</h2>
-          <p class="lead">30 minutes with the Sparq team. We map your outbound plan together, whether you work with us
-            or not. Bring your offer and your last campaign's numbers if you have them.</p>
-        </div>
-        <div class="book">
-          <div class="card bk rv">
-            <div class="hd"><img src="assets/nish-avatar.jpg" alt="">
-              <div><b>30-minute discovery call</b><span>with Nish · Sparq Labs</span></div>
-            </div>
-            <div class="slots" aria-hidden="true">
-              <div class="d"><span>MON</span><b>2</b></div>
-              <div class="d on"><span>TUE</span><b>3</b></div>
-              <div class="d"><span>WED</span><b>4</b></div>
-              <div class="d"><span>THU</span><b>5</b></div>
-              <div class="d"><span>FRI</span><b>6</b></div>
-            </div>
-            <div class="times" aria-hidden="true"><span>10:00</span><span class="on">15:00</span><span>17:30</span>
-            </div>
-            <a class="btn btn-blue" href="https://cal.com/shrinish/30mins" target="_blank" rel="noopener">Open Nish's
-              calendar<span class="ar"><svg viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></a>
-            <div>
-              <p style="font-size:13px;color:var(--ink-3);margin-bottom:8px">Calendar not loading? Email Nish directly.
-                He reads every email.</p>
-              <div class="copybox"><span>nishkarsh@getsparq.ai</span><button type="button"
-                  data-copy="nishkarsh@getsparq.ai">Copy</button></div>
-            </div>
-          </div>
-          <div class="card n bk rv d1" id="audit"><span class="label"><b>Free outbound audit</b></span>
-            <h3 style="font:500 clamp(26px,2.6vw,32px) var(--f-display);letter-spacing:-.035em">Not ready for a
-              programme? Start with an audit.</h3>
-            <p style="color:var(--on-night-2)">A 30-minute on-screen review of what you are running today. You keep the
-              findings either way.</p>
-            <ul class="ticks">
-              <li>Deliverability and DNS health check on your sending domains</li>
-              <li>Market and buying-signal opportunities you are missing</li>
-              <li>Copy review of your current sequences</li>
-            </ul>
-            <div class="box"><b>Written breakdown within 24 hours</b><span>Prioritised fixes, in plain language, that
-                your team can act on.</span></div>
-            <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-blue"
-                href="https://cal.com/shrinish/30mins" target="_blank" rel="noopener">Book your free audit call<span
-                  class="ar"><svg viewBox="0 0 16 16">
-                    <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                      stroke-linecap="round" stroke-linejoin="round" />
-                  </svg></span></a><a class="btn btn-line n" href="labs.html">Try the free tools</a></div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="sec" style="padding-top:0">
-      <div class="wrap faq">
-        <div class="faq-side"><span class="label">Questions</span>
-          <h2 class="reveal-words">What people ask on the first call</h2>
-          <p class="reviewed">Answered by <b>Nishkarsh Agarwal</b>, Founder · Anything else, ask Nish directly.</p>
-          <div class="card n"><b>Still deciding?</b><span>Talk to the GTM engineer who would run your account.</span><a
-              class="btn btn-blue btn-sm" href="#book">Book a strategy call<span class="ar"><svg viewBox="0 0 16 16">
-                  <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" stroke-linejoin="round" />
-                </svg></span></a></div>
-        </div>
-        <div class="qa ">
-          <details>
-            <summary>What exactly is included?<span class="pm"><svg viewBox="0 0 12 12">
-                  <path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" />
-                </svg></span></summary>
-            <div class="ans">Everything from market mapping to the booked call: signal research, list building and
-              verification, domain and inbox infrastructure, copy, sending, deliverability monitoring, reply handling,
-              calendar booking, CRM sync, nurture, database reactivation and custom workflows, with a Monday scorecard
-              and a Friday health score. You bring the offer and take the calls.</div>
-          </details>
-          <details>
-            <summary>How fast are we live?<span class="pm"><svg viewBox="0 0 12 12">
-                  <path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" />
-                </svg></span></summary>
-            <div class="ans">Campaign launch in three days once your offer, exclusions and access are approved. We set
-              up the workflow, prepare the first signal-matched list and copy, then launch. Warm-up and deliverability
-              checks continue after launch.</div>
-          </details>
-          <details>
-            <summary>Do you guarantee results?<span class="pm"><svg viewBox="0 0 12 12">
-                  <path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" />
-                </svg></span></summary>
-            <div class="ans">We commit to a three-day campaign launch after kickoff inputs and approvals are in place.
-              We do not guarantee meetings or revenue; targets are agreed in writing and reported against every week.
-            </div>
-          </details>
-          <details>
-            <summary>What does it cost?<span class="pm"><svg viewBox="0 0 12 12">
-                  <path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" />
-                </svg></span></summary>
-            <div class="ans">Managed outbound is typically a fit for teams budgeting between $3,000 and $12,000 a month,
-              depending on scope and channels, with a three-month minimum commitment. Domains, inboxes and data are
-              billed at cost and itemised on every invoice. You get the exact number on the strategy call. See the <a
-                href="pricing.html">pricing page</a> for the full breakdown.</div>
-          </details>
-          <details>
-            <summary>Who handles the replies?<span class="pm"><svg viewBox="0 0 12 12">
-                  <path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" />
-                </svg></span></summary>
-            <div class="ans">Our reply desk. Every reply is classified and timestamped. Positives get a first response
-              within two minutes, and a person is on the thread within fifteen minutes on shift, 09:00 to 01:00 IST.
-              Calls are booked onto your calendar and synced to your CRM. Not-now replies are nurtured, not dropped.
-            </div>
-          </details>
-          <details>
-            <summary>Do you run LinkedIn as well as email?<span class="pm"><svg viewBox="0 0 12 12">
-                  <path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" />
-                </svg></span></summary>
-            <div class="ans">Yes, where your buyers spend time there. Tier-one accounts get a connection and a message
-              synced with the email cadence so nobody is hit twice. Human-paced and safe for your account.</div>
-          </details>
-          <details>
-            <summary>How do you protect my domain reputation?<span class="pm"><svg viewBox="0 0 12 12">
-                  <path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" />
-                </svg></span></summary>
-            <div class="ans">Outbound runs on separate lookalike domains, never your main one. Each is authenticated
-              with SPF, DKIM and DMARC and warmed before use. Inboxes are seed-tested twice a week, and a domain that
-              drops below 85% inbox placement is pulled and replaced. Daily gates hold bounces under 1.5%.</div>
-          </details>
-          <details>
-            <summary>Who owns the domains, inboxes and data?<span class="pm"><svg viewBox="0 0 12 12">
-                  <path d="M6 1v10M1 6h10" fill="none" stroke="currentColor" stroke-width="1.8"
-                    stroke-linecap="round" />
-                </svg></span></summary>
-            <div class="ans">You do. Infrastructure is bought for your business and billed at cost, and the lists we
-              build are yours to keep if we stop working together.</div>
-          </details>
-        </div>
-      </div>
-    </section>
-    <section class="sec frame" style="padding-bottom:14px">
-      <div class="block dark spot final rv">
-        <div class="gridlines"></div><span class="glow"></span>
-        <span class="label" style="position:relative"><b>Next step</b></span>
-        <h2>Want the system that booked meetings at FIFA and CEQUENS?</h2>
-        <p class="lead">A 30-minute discovery call. If it is a fit, the strategy call that follows comes with your
-          market mapped, 20 signal-matched accounts and a sample sequence written for you, before you pay anything.</p>
-        <form class="cap" data-book novalidate style="max-width:560px"><label for="cta-email"
-            style="position:absolute;left:-9999px">Work email</label><input id="cta-email" type="email"
-            placeholder="Work email" autocomplete="email"><button class="btn btn-blue" type="submit">Book a free
-            strategy call<span class="ar"><svg viewBox="0 0 16 16">
-                <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8"
-                  stroke-linecap="round" stroke-linejoin="round" />
-              </svg></span></button></form>
-        <p class="form-msg" hidden></p>
-        <div class="pts"><span>No commitment required</span><span>Your market mapped</span><span>20 signal-matched
-            accounts</span><span>A sample sequence</span></div>
-      </div>
-    </section>
-  </main>
-  <footer class="frame">
-    <div class="block dark foot-blk">
-      <div class="gridlines"></div>
-      <div class="foot">
-        <div><a class="logo" href="./" style="color:#fff"><svg viewBox="0 0 486 626" aria-hidden="true">
-              <path fill="#2E77FC"
-                d="M113.9 372.4C85.0 367.2 56.8 348.5 41.2 324.2C21.9 294.0 18.4 258.1 31.1 219.8C34.9 208.3 45.9 185.5 53.5 173.5C88.4 118.4 145.4 74.6 221.1 44.7C261.1 28.8 305.8 16.8 357.0 8.1C396.3 1.4 421.1 -0.9 433.8 0.9C459.0 4.6 475.3 16.5 482.6 36.4C490.4 57.9 482.7 82.9 464.0 97.1C456.3 102.9 448.6 106.7 427.6 115.1C398.2 126.9 377.7 140.6 345.6 169.9C313.4 199.3 282.6 236.8 247.8 289.0C238.4 303.0 227.9 318.1 224.5 322.5C196.4 358.5 168.5 374.1 133.0 373.9C126.7 373.9 118.1 373.2 113.9 372.4Z" />
-              <path fill="#24BBBB"
-                d="M52.5 625.0C23.7 620.4 4.4 603.0 0.8 578.5C-2.4 556.1 10.0 533.5 31.5 522.3C35.9 520.0 48.3 515.2 59.0 511.5C86.9 502.0 104.8 492.5 129.3 474.1C171.4 442.5 208.0 404.2 250.8 347.0C279.0 309.2 291.3 296.2 310.4 283.8C328.0 272.5 346.1 267.5 367.0 268.3C381.4 268.9 390.5 270.6 403.0 275.4C428.7 285.0 449.7 304.3 462.0 329.5C474.4 354.7 476.8 381.1 469.5 409.4C460.1 445.5 433.0 486.6 398.1 517.8C343.7 566.2 267.7 598.8 171.5 614.9C124.1 622.8 68.8 627.5 52.5 625.0Z" />
-            </svg>Sparq Labs</a>
-          <p>Signal-led outbound systems, built and run by GTM engineers. Bengaluru and Dubai, with clients across
-            India, the US, the UK and the GCC.</p>
-          <div class="socials"><a href="https://www.linkedin.com/company/sparqai/" target="_blank" rel="noopener"
-              aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor">
-                <path
-                  d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9V21H9z" />
-              </svg></a><a href="https://www.instagram.com/getsparqai/" target="_blank" rel="noopener"
-              aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="3" y="3" width="18" height="18" rx="5" />
-                <circle cx="12" cy="12" r="4" />
-                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
-              </svg></a></div>
-        </div>
-        <div>
-          <h4>Company</h4>
-          <ul>
-            <li><a href="./#services">Services</a></li>
-            <li><a href="./#engine">The engine</a></li>
-            <li><a href="./#results">Results</a></li>
-            <li><a href="pricing.html">Pricing</a></li>
-            <li><a href="./#about">Founder</a></li>
-            <li><a href="blog.html">Blog</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Free tools</h4>
-          <ul>
-            <li><a href="labs.html#mailbox">Mailbox calculator</a></li>
-            <li><a href="labs.html#checker">Cold email checker</a></li>
-            <li><a href="labs.html#generator">Cold email generator</a></li>
-            <li><a href="labs.html#dns">SPF &amp; DMARC builder</a></li>
-            <li><a href="tools.html">Our tool stack</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Get started</h4>
-          <ul>
-            <li><a href="./#book">Book a call</a></li>
-            <li><a href="./#audit">Free outbound audit</a></li>
-            <li><span>nishkarsh@getsparq.ai</span></li>
-            <li><a href="https://gtme.school" target="_blank" rel="noopener">GTME.School</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="wordmark" aria-hidden="true">sparq labs</div>
-      <div class="foot-bot"><span>© 2026 Sparq Labs. All rights reserved.</span><span>Campaign launch in 3 days.</span>
-      </div>
-    </div>
-  </footer>
-  <script src="site.js"></script>
-</body>
+</header>
 
+<main id="main">
+
+<!-- S1 · HERO -->
+<section class="sec dark hero" id="top" aria-labelledby="h1">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M7 3h10v2h3v3a5 5 0 0 1-4.6 5A5 5 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A5 5 0 0 1 8.6 13 5 5 0 0 1 4 8V5h3V3zm0 4H6v1a3 3 0 0 0 1.3 2.5A6 6 0 0 1 7 9V7zm10 0v2c0 .5 0 1-.3 1.5A3 3 0 0 0 18 8V7h-1z"/></svg><span><b>Clay Cup 2026 · Top 3, India</b><span class="pc"> · Clay &amp; Instantly certified</span></span></div>
+      <h1 id="h1" data-ab="hero-h1">
+        <span class="ha">Your next client just
+        <span class="rot" aria-live="off">
+          <span class="d on">raised a Series A.</span><span class="d">posted 4 SDR roles.</span><span class="d">hired a new VP Sales.</span><span class="d">switched their CRM.</span><span class="d">hit your pricing twice.</span>
+          <span class="m on">raised a Series A.</span><span class="m">posted SDR roles.</span><span class="m">hired a VP Sales.</span><span class="m">switched CRMs.</span><span class="m">hit pricing twice.</span>
+        </span>
+        We book the call first.</span>
+      </h1>
+      <p class="sub">We find accounts with a reason to buy now, write to them and put qualified calls on your calendar.</p>
+      <form class="capture" data-form="hero" action="#book" novalidate>
+        <label class="sr" for="em-hero">Work email</label>
+        <input id="em-hero" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Work email">
+        <button class="btn" type="submit">Book a call <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </form>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Live in 3 days</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Market map + 20 accounts before you pay</li>
+        <li><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Domains and data in your name</li>
+      </ul>
+      <a class="tlink alt" href="#book" data-audit data-cta="hero-audit">Not ready yet? Get a free outbound audit →</a>
+    </div>
+    <div class="vid" id="video">
+      <button class="vid-btn" type="button" data-vimeo="1104511410" data-h="8b4c047782" aria-label="Play video: how we book the call first, 2 minutes 33 seconds">
+        <img src="assets/video-poster-640.webp" srcset="assets/video-poster-640.webp 640w, assets/video-poster.webp 960w" sizes="(max-width:1100px) 92vw, 520px" width="960" height="540" alt="" fetchpriority="low" decoding="async">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></span>
+      </button>
+      <div class="vid-cap"><div><b>How we book the call first</b><span>2:33 · the system, the results, the investment · captions on</span></div><a href="https://vimeo.com/1104511410/8b4c047782" rel="noopener" target="_blank">Watch on Vimeo ↗</a></div>
+    </div>
+  </div>
+  <div class="wrap logos" aria-label="Clients">
+    <p>Trusted by B2B teams in India, the US, the UK and the GCC</p>
+    <div class="marquee">
+      <div class="track">
+        <ul><li>MZ Media</li><li>RouteElite</li><li>HappyFolks</li><li>FilterKing</li><li>OkayDone</li><li>Zaap.ai</li><li>Sufix Tech</li><li>byeHotelier</li></ul>
+        <ul aria-hidden="true"><li>MZ Media</li><li>RouteElite</li><li>HappyFolks</li><li>FilterKing</li><li>OkayDone</li><li>Zaap.ai</li><li>Sufix Tech</li><li>byeHotelier</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S2 · PROOF IN NUMBERS -->
+<section class="sec light" aria-label="Proof in numbers">
+  <div class="wrap">
+    <div class="nums">
+      <div class="num fu"><b>874</b><span>opportunities logged in one client workspace, Feb–Jul</span></div>
+      <div class="num fu"><b>$215K</b><span>pipeline from one 13.4K-email campaign</span></div>
+      <div class="num fu"><b>14.9%</b><span>reply rate on a 5,602-contact campaign (835 replies)</span></div>
+      <div class="num fu"><b>13+</b><span>B2B teams across India, the US, the UK and the GCC</span></div>
+    </div>
+    <p class="fine src">Source: client sending dashboards, names removed. Reply rate counts every reply.</p>
+    <ul class="creds" aria-label="Credentials">
+      <li><img src="assets/badges/clay-expert-48.webp" width="28" height="28" alt="" loading="lazy">Clay Certified Expert</li>
+      <li><img src="assets/badges/instantly-48.webp" width="28" height="28" alt="" loading="lazy">Instantly Certified Expert</li>
+      <li><img src="assets/badges/salesforce-cpq-48.webp" width="28" height="28" alt="" loading="lazy">Salesforce CPQ Specialist</li>
+      <li><span class="ic"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="#F25022" d="M1 1h6.5v6.5H1z"/><path fill="#7FBA00" d="M8.5 1H15v6.5H8.5z"/><path fill="#00A4EF" d="M1 8.5h6.5V15H1z"/><path fill="#FFB900" d="M8.5 8.5H15V15H8.5z"/></svg></span>Microsoft Indirect CSP Reseller</li>
+      <li><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true" fill="#D9A21B"><path d="M7 3h10v2h3v3a5 5 0 0 1-4.6 5A5 5 0 0 1 13 15.9V18h3v3H8v-3h3v-2.1A5 5 0 0 1 8.6 13 5 5 0 0 1 4 8V5h3V3z"/></svg></span>Clay Cup 2026 · Top 3, India</li>
+    </ul>
+  </div>
+</section>
+
+<!-- S3 · WHY SIGNAL-LED -->
+<section class="sec dark" aria-labelledby="h-why">
+  <div class="wrap split">
+    <div class="fu">
+      <span class="eyebrow">Why signal-led</span>
+      <h2 id="h-why">Most cold email fails because it's sent at the wrong time.</h2>
+      <p class="lede">We only contact accounts where something just changed: funding, a new sales leader, a hiring spike, a CRM switch, a pricing-page visit. Then we open with that reason. Fewer sends, more replies, safer domains.</p>
+      <div class="cmp">
+        <div class="old"><h3>Typical agency</h3><ul><li>Buys a list by title and blasts it until it runs dry</li><li>Same pitch to everyone</li><li>Burns your main domain</li></ul></div>
+        <div class="new"><h3>Sparq Labs</h3><ul><li>Rebuilds the list from live buying signals</li><li>First line written around the signal</li><li>Separate domains in your name, pulled below 85% placement</li></ul></div>
+      </div>
+    </div>
+    <div class="feed fu" aria-label="Example live buying signals">
+      <div class="feed-h"><span>live_buying_signals · your market</span><i>7 new today</i></div>
+      <div class="rows" id="rows">
+        <div class="row"><div><b>Series A closed, $14M</b><small>B2B SaaS · 120 staff · US</small></div><span class="tag t-funding">funding</span></div>
+        <div class="row"><div><b>Posted 4 SDR roles this week</b><small>Revenue team scaling</small></div><span class="tag t-hiring">hiring</span></div>
+        <div class="row"><div><b>New VP Sales started</b><small>Day 18 in seat</small></div><span class="tag t-job">job change</span></div>
+        <div class="row"><div><b>Pricing page visited twice</b><small>Identified by visitor de-anon</small></div><span class="tag t-intent">intent</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 · RESULTS -->
+<section class="sec light" id="results" aria-labelledby="h-res">
+  <div class="wrap">
+    <div class="head fu">
+      <span class="eyebrow">Client results</span>
+      <h2 id="h-res">What we've booked for clients this year</h2>
+    </div>
+    <div class="cases">
+      <article class="case feat fu">
+        <div class="case-top"><span class="co"><span class="mono" aria-hidden="true">MZ</span>MZ Media</span><span class="ind">SaaS video agency</span></div>
+        <div class="big">41+</div><div class="lbl">SQLs in one month</div>
+        <p>Email, LinkedIn, Loom and AI voice, with a reply agent routing interest into their CRM.</p>
+        <a class="tlink" href="results.html#mz-media">Read the case study →</a>
+      </article>
+      <article class="case fu">
+        <div class="case-top"><span class="co"><span class="mono" aria-hidden="true">FI</span>FilterKing</span><span class="ind">Industrial · HVAC</span></div>
+        <div class="big">76</div><div class="lbl">opportunities</div>
+        <p>Rebuilt the list, kept the copy. 47% of replies became opportunities.</p>
+        <a class="tlink" href="results.html#filterking">Read the case study →</a>
+      </article>
+      <article class="case fu">
+        <div class="case-top"><span class="co"><span class="mono" aria-hidden="true">RO</span>RouteElite</span><span class="ind">Logistics · US</span></div>
+        <div class="big">$38,440</div><div class="lbl">new revenue</div>
+        <p>350+ recurring subscriptions. Response rate from 0.5% to 5%+ in 60 days.</p>
+        <a class="tlink" href="results.html#routeelite">Read the case study →</a>
+      </article>
+    </div>
+    <div class="receipts" aria-label="Campaign receipts">
+      <div class="rc fu"><b>11.6%</b><span><i>1,185 contacts</i><i>137 replies · 52 opps</i></span></div>
+      <div class="rc fu"><b>14.9%</b><span><i>5,602 contacts</i><i>835 replies · 196 opps</i></span></div>
+      <div class="rc fu"><b>15.2%</b><span><i>2,743 contacts</i><i>418 replies · 108 opps</i></span></div>
+      <div class="rc fu"><b>10.2%</b><span><i>1,565 contacts</i><i>160 replies · 51 opps</i></span></div>
+    </div>
+    <div class="after"><a class="tlink" href="results.html">See all 8 client results →</a><span class="fine">Results are specific to each engagement and are not a promise of future performance.</span></div>
+  </div>
+</section>
+
+<!-- S5 · TESTIMONIALS + SECOND CONVERSION POINT -->
+<section class="sec white" id="clients" aria-labelledby="h-say">
+  <div class="wrap">
+    <!--
+      TESTIMONIALS (brief S5): real quotes only. Never placeholder quotes or stock photos.
+      To publish, remove the `hidden` attribute below and fill one <figure> per real client (1–3; don't pad).
+      Each quote: max 40 words and names a result ("14 meetings in the first month"), 48px photo, name, title, company logo.
+    -->
+    <div hidden data-testimonials>
+      <div class="head"><span class="eyebrow">What clients say</span><h2>Heads of sales and founders who hired us</h2></div>
+      <div class="quotes">
+        <!--
+        <figure class="quote">
+          <blockquote>Quote naming a result.</blockquote>
+          <figcaption><img src="assets/clients/NAME.webp" width="48" height="48" alt=""><span><b>Client name</b>Title, Company</span><img class="lg" src="assets/clients/LOGO.svg" alt="Company"></figcaption>
+        </figure>
+        -->
+      </div>
+    </div>
+    <div class="convert fu">
+      <div>
+        <h2 id="h-say">See what this looks like on your market.</h2>
+        <p class="fine proofline">On the call: your market mapped and the signals worth chasing. Teams like MZ Media, FilterKing and RouteElite started here.</p>
+      </div>
+      <form class="capture" data-form="mid" action="#book" novalidate>
+        <label class="sr" for="em-mid">Work email</label>
+        <input id="em-mid" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Work email">
+        <button class="btn" type="submit">Book a call <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- S6 · HOW IT WORKS -->
+<section class="sec dark" id="how-it-works" aria-labelledby="h-how">
+  <div class="wrap">
+    <div class="head fu">
+      <span class="eyebrow">How it works</span>
+      <h2 id="h-how">Live in 3 days. Calls on your calendar from week 1.</h2>
+    </div>
+    <ol class="steps" style="list-style:none;margin:0;padding:0">
+      <li class="step fu"><small>Day 1</small><h3>Map</h3><p>Offer, exclusions, market map and the signals that matter for your sale.</p></li>
+      <li class="step fu"><small>Day 1–2</small><h3>Build</h3><p>Sending domains in your name, accounts scored, contacts found and verified.</p></li>
+      <li class="step fu"><small>Day 3</small><h3>Launch</h3><p>Email and LinkedIn live, reply desk on shift.</p></li>
+      <li class="step out fu"><small>Week 1+</small><h3>Meetings</h3><p>Qualified calls booked, Monday scorecard.</p></li>
+    </ol>
+    <div class="inc fu">
+      <h3>What's included</h3>
+      <ul>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sending infrastructure in your name</li>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Market map &amp; signal research</li>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Verified contacts</li>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Copy written around the signal</li>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Email + LinkedIn sequences</li>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Reply desk: positives answered in under 2 min</li>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>CRM sync</li>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Monday scorecard</li>
+      </ul>
+    </div>
+    <p class="infra fu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/></svg><span><b>400+ inboxes across 130+ domains under management.</b> Any domain below 85% inbox placement is pulled and replaced. Bounces held under 1.5%.</span></p>
+    <div class="stack fu">
+      <span>Runs on</span>
+      <ul>
+        <li><img src="assets/tools/clay-40.webp" width="20" height="20" alt="" loading="lazy">Clay</li>
+        <li><img src="assets/tools/smartlead-40.webp" width="20" height="20" alt="" loading="lazy">Smartlead</li>
+        <li><img src="assets/tools/instantly-40.webp" width="20" height="20" alt="" loading="lazy">Instantly</li>
+        <li><img src="assets/tools/heyreach-40.webp" width="20" height="20" alt="" loading="lazy">HeyReach</li>
+        <li><img src="assets/tools/hubspot-40.webp" width="20" height="20" alt="" loading="lazy">HubSpot</li>
+        <li><img src="assets/tools/n8n-40.webp" width="20" height="20" alt="" loading="lazy">n8n</li>
+      </ul>
+      <a class="tlink" href="tools.html">See the full stack →</a>
+    </div>
+  </div>
+</section>
+
+<!-- S7 · ENGAGEMENTS & PRICING -->
+<section class="sec light" id="pricing" aria-labelledby="h-price">
+  <div class="wrap">
+    <div class="head fu">
+      <span class="eyebrow">Engagements</span>
+      <h2 id="h-price">Pick how much of your outbound we run</h2>
+      <p class="anchor"><b>Engagements from $3,000/month.</b> Infrastructure billed at cost.</p>
+    </div>
+    <div class="tiers">
+      <article class="tier fu">
+        <h3>Outbound infrastructure</h3>
+        <p class="for">Land in the inbox, not spam</p>
+        <div class="price sc">Scoped</div><p class="pnote">one-time setup, priced on the call</p>
+        <ul>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Domains and inboxes in your name</li>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>SPF, DKIM, DMARC set up</li>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Warm-up + seed tests twice a week</li>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Sequencer with rotation and limits</li>
+        </ul>
+        <a class="btn ink" href="#book" data-cta="tier-infra" data-tier="infrastructure">Book a call</a>
+      </article>
+      <article class="tier pop fu">
+        <span class="badge">Most chosen</span>
+        <h3>Managed outbound</h3>
+        <p class="for">We run everything and book the calls</p>
+        <div class="price">From $3,000<small>/month</small></div><p class="pnote">up to $12K by scope · 3-month minimum</p>
+        <ul>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Infrastructure</li>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Market map, signals, verified lists</li>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Copy, email + LinkedIn</li>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Reply desk + booking, Monday scorecard</li>
+        </ul>
+        <a class="btn" href="#book" data-cta="tier-managed" data-tier="managed">Book a call <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </article>
+      <article class="tier fu">
+        <h3>GTM engineering &amp; RevOps</h3>
+        <p class="for">Custom builds for your team</p>
+        <div class="price sc">Scoped</div><p class="pnote">project or retainer, priced on the call</p>
+        <ul>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Clay tables and signal monitors</li>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Enrichment waterfalls</li>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>CRM, nurture and revenue workflows</li>
+          <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Built in your stack, handed over</li>
+        </ul>
+        <a class="btn ink" href="#book" data-cta="tier-engineering" data-tier="engineering">Book a call</a>
+      </article>
+    </div>
+    <p class="risk fu"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span><b>Before you pay anything:</b> your market mapped, 20 signal-matched accounts and a sample sequence. Infrastructure billed at cost. You own the domains, inboxes and data.</span></p>
+  </div>
+</section>
+
+<!-- S8 · TEAM & FOUNDER -->
+<section class="sec white" id="team" aria-labelledby="h-team">
+  <div class="wrap">
+    <div class="head fu">
+      <span class="eyebrow">The team</span>
+      <h2 id="h-team">A senior team, not an account manager</h2>
+    </div>
+    <div class="team">
+      <figure class="fq fu">
+        <blockquote>“I started Sparq Labs after three years of building outbound systems. I'm still in every client's Monday review.”</blockquote>
+        <figcaption><img src="assets/nish-160.webp" width="56" height="56" alt="Nishkarsh Agarwal" loading="lazy"><div><b>Nishkarsh Agarwal</b><span>Founder &amp; Head of GTM Engineering</span></div><a href="https://www.linkedin.com/company/sparqai/" rel="noopener" target="_blank">LinkedIn ↗</a></figcaption>
+      </figure>
+      <div class="crew fu">
+        <!-- TEAM ROW: replace each role tile with a real photo (<img class="av" src="..." width="48" height="48" alt="">) and first name when supplied. -->
+        <ul class="people">
+          <li><span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6 4 4 6-8"/><path d="M14 7h6v6"/></svg></span><div><b>GTM engineers</b><span>Own each account end to end</span></div></li>
+          <li><span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/></svg></span><div><b>Reply desk</b><span>Every reply classified and answered</span></div></li>
+          <li><span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span><div><b>Research &amp; data</b><span>Signals, lists and verification</span></div></li>
+          <li><span class="av" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16v4z"/></svg></span><div><b>Content &amp; design</b><span>Copy written around the signal</span></div></li>
+        </ul>
+        <p class="facts"><b>One GTM engineer owns your account end to end, with a maximum of 6 accounts each.</b> The reply desk is on shift 09:00–01:00 IST. Offices in Bengaluru and Dubai.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S9 · FAQ -->
+<section class="sec light" id="faq" aria-labelledby="h-faq">
+  <div class="wrap faq">
+    <div class="fu">
+      <span class="eyebrow">Questions</span>
+      <h2 id="h-faq">What people ask on the first call</h2>
+    </div>
+    <div class="qa fu">
+      <details open><summary>What does it cost?<i aria-hidden="true"></i></summary><p>Managed outbound starts at $3,000 a month and runs up to $12,000 depending on scope and channels, with a three-month minimum. Infrastructure and engineering builds are scoped on the call. Sending infrastructure is billed at cost, in your name, and itemised on every invoice.</p></details>
+      <details><summary>Do you guarantee results?<i aria-hidden="true"></i></summary><p>We commit to a three-day launch once your offer, exclusions and access are approved. We don't guarantee meetings or revenue. Targets are agreed in writing and reported every week by the GTM engineer who owns your account, and they never carry more than six accounts.</p></details>
+      <details><summary>Who owns the domains, inboxes and data?<i aria-hidden="true"></i></summary><p>You do. Domains and inboxes are bought for your business, and the lists we build are yours to keep if we stop working together.</p></details>
+      <details><summary>Who handles the replies?<i aria-hidden="true"></i></summary><p>Our reply desk. Every reply is classified and timestamped, a person is on every positive thread, and calls are booked straight onto your calendar and synced to your CRM. Not-now replies are nurtured, not dropped.</p></details>
+      <details><summary>Do I need my own data tools?<i aria-hidden="true"></i></summary><p>No. The data, enrichment and signal tools we run on your behalf are included in managed outbound, so you never pay for seats you don't need.</p></details>
+      <details><summary>Do you run LinkedIn as well as email?<i aria-hidden="true"></i></summary><p>Yes, where your buyers spend time there. Tier-one accounts get a connection and a message synced with the email cadence, so nobody is contacted twice. Human-paced and safe for your account.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- S10 · BOOK A CALL -->
+<section class="sec dark" id="book" aria-labelledby="h-book">
+  <div class="wrap book">
+    <div>
+      <span class="eyebrow">Book a call</span>
+      <h2 id="h-book">30 minutes. You leave with a plan either way.</h2>
+      <ul class="get">
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Your market and the signals worth chasing</li>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>What a 90-day outbound plan looks like for you</li>
+        <li><svg class="chk" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>If it's a fit: 20 signal-matched accounts and a sample sequence before you pay</li>
+      </ul>
+      <a class="tlink alt" id="audit" href="https://cal.com/shrinish/30mins" data-audit data-cta="book-audit">Not ready? Get a free outbound audit: written findings in 24 hours →</a>
+      <div class="who"><img src="assets/nish-avatar.jpg" width="40" height="40" alt="" loading="lazy"><span><b>You'll talk to our team</b>the GTM engineers who would run your account</span></div>
+      <p class="trust">Booked calls for <b>MZ Media</b>, <b>FilterKing</b>, <b>RouteElite</b> and 10+ other B2B teams.</p>
+    </div>
+    <div class="cal" id="cal" aria-label="Booking calendar">
+      <div class="cal-wait"><span class="spin" aria-hidden="true"></span><span>Loading the calendar…</span><a class="tlink" href="https://cal.com/shrinish/30mins" target="_blank" rel="noopener" data-cta="cal-fallback">Open the calendar in a new tab ↗</a></div>
+      <div id="cal-inline" style="width:100%;height:100%;overflow:auto"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="./" aria-label="Sparq Labs home"><svg viewBox="0 0 486 626" aria-hidden="true"> <path fill="#2E77FC" d="M113.9 372.4C85.0 367.2 56.8 348.5 41.2 324.2C21.9 294.0 18.4 258.1 31.1 219.8C34.9 208.3 45.9 185.5 53.5 173.5C88.4 118.4 145.4 74.6 221.1 44.7C261.1 28.8 305.8 16.8 357.0 8.1C396.3 1.4 421.1 -0.9 433.8 0.9C459.0 4.6 475.3 16.5 482.6 36.4C490.4 57.9 482.7 82.9 464.0 97.1C456.3 102.9 448.6 106.7 427.6 115.1C398.2 126.9 377.7 140.6 345.6 169.9C313.4 199.3 282.6 236.8 247.8 289.0C238.4 303.0 227.9 318.1 224.5 322.5C196.4 358.5 168.5 374.1 133.0 373.9C126.7 373.9 118.1 373.2 113.9 372.4Z" /> <path fill="#24BBBB" d="M52.5 625.0C23.7 620.4 4.4 603.0 0.8 578.5C-2.4 556.1 10.0 533.5 31.5 522.3C35.9 520.0 48.3 515.2 59.0 511.5C86.9 502.0 104.8 492.5 129.3 474.1C171.4 442.5 208.0 404.2 250.8 347.0C279.0 309.2 291.3 296.2 310.4 283.8C328.0 272.5 346.1 267.5 367.0 268.3C381.4 268.9 390.5 270.6 403.0 275.4C428.7 285.0 449.7 304.3 462.0 329.5C474.4 354.7 476.8 381.1 469.5 409.4C460.1 445.5 433.0 486.6 398.1 517.8C343.7 566.2 267.7 598.8 171.5 614.9C124.1 622.8 68.8 627.5 52.5 625.0Z" /> </svg>Sparq Labs</a>
+        <p>Signal-led outbound, built and run by GTM engineers. Bengaluru and Dubai, with clients across India, the US, the UK and the GCC.</p>
+      </div>
+      <div><h3>Company</h3><ul><li><a href="#results">Results</a></li><li><a href="#how-it-works">How it works</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#team">Team</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h3>Resources</h3><ul><li><a href="blog.html">Blog</a></li><li><a href="labs.html">Free tools</a></li><li><a href="tools.html">Tool stack</a></li><li><a href="https://gtme.school" rel="noopener">GTME.School</a></li><li><a href="results.html">All client results</a></li></ul></div>
+      <div><h3>Get started</h3><ul><li><a href="#book" data-cta="footer">Book a call</a></li><li><a href="#book" data-audit data-cta="footer-audit">Get a free outbound audit</a></li><li><a href="mailto:nishkarsh@getsparq.ai">nishkarsh@getsparq.ai</a></li></ul></div>
+    </div>
+    <div class="foot-b"><span>© 2026 Sparq Labs. All rights reserved.</span><span class="soc"><a href="https://www.linkedin.com/company/sparqai/" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.instagram.com/getsparqai/" rel="noopener" target="_blank">Instagram</a></span></div>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <span><b>30-minute call</b>You leave with a plan either way</span>
+  <a class="btn" href="#book" data-cta="sticky" tabindex="-1">Book a call</a>
+</div>
+
+<script src="sparq.js" defer></script>
+</body>
 </html>
