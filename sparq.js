@@ -76,6 +76,71 @@
   rotator('.rot .d');
   rotator('.rot .m');
 
+  /* ---------- stagger reveals inside grids ---------- */
+  d.querySelectorAll('.nums,.cases,.all-cases,.receipts,.steps,.tiers,.quotes,.people,.shots,.qa').forEach(function (g) {
+    var i = 0;
+    Array.prototype.forEach.call(g.children, function (c) {
+      if (!c.classList.contains('fu')) c.classList.add('fu');
+      c.style.setProperty('--d', Math.min(i++, 6) * 0.08 + 's');
+    });
+  });
+
+  /* ---------- scroll progress + steps connector (one rAF per frame) ---------- */
+  var prog = d.createElement('div'); prog.className = 'prog'; prog.setAttribute('aria-hidden', 'true'); d.body.appendChild(prog);
+  var steps = d.querySelector('.steps'), ticking = false;
+  function onScrollFx() {
+    ticking = false;
+    var h = d.documentElement.scrollHeight - w.innerHeight;
+    prog.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, w.scrollY / h) : 0) + ')';
+    if (steps) {
+      var r = steps.getBoundingClientRect(), vh = w.innerHeight;
+      var p = Math.max(0, Math.min(1, (vh * 0.85 - r.top) / (vh * 0.5)));
+      steps.style.setProperty('--p', reduce ? 1 : p.toFixed(3));
+    }
+  }
+  if (!reduce) {
+    w.addEventListener('scroll', function () { if (!ticking) { ticking = true; w.requestAnimationFrame(onScrollFx); } }, { passive: true });
+    w.addEventListener('resize', onScrollFx, { passive: true });
+    w.requestAnimationFrame(onScrollFx);
+  } else if (steps) steps.style.setProperty('--p', 1);
+
+  /* ---------- count-up numbers when they enter view (final text unchanged) ---------- */
+  var nums = d.querySelectorAll('.num b,.case .big,.rc b');
+  if ('IntersectionObserver' in w && !reduce && nums.length) {
+    var cio2 = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        cio2.unobserve(e.target);
+        var el = e.target, txt = el.textContent, m = txt.match(/^([^\d]*)([\d,]*\.?\d+)(.*)$/);
+        if (!m) return;
+        var raw = m[2], val = parseFloat(raw.replace(/,/g, '')), dec = (raw.split('.')[1] || '').length, comma = raw.indexOf(',') > -1;
+        var t0 = null, dur = 1300;
+        el.style.minWidth = el.offsetWidth + 'px';
+        function fmt(v) { var s = v.toFixed(dec); if (comma) s = s.replace(/\B(?=(\d{3})+(?!\d))/g, ','); return m[1] + s + m[3]; }
+        function step(t) {
+          if (!t0) t0 = t;
+          var k = Math.min(1, (t - t0) / dur), ease = 1 - Math.pow(1 - k, 3);
+          el.textContent = k < 1 ? fmt(val * ease) : txt;
+          if (k < 1) w.requestAnimationFrame(step);
+        }
+        w.requestAnimationFrame(step);
+      });
+    }, { threshold: 0.6 });
+    nums.forEach(function (n) { cio2.observe(n); });
+  }
+
+  /* ---------- cursor spotlight on cards (pointer devices only) ---------- */
+  if (w.matchMedia && w.matchMedia('(hover:hover)').matches && !reduce) {
+    d.querySelectorAll('.case,.tier,.quote,.step,.rc,.shot,.people li').forEach(function (c) {
+      c.classList.add('glow');
+      c.addEventListener('pointermove', function (ev) {
+        var r = c.getBoundingClientRect();
+        c.style.setProperty('--mx', (ev.clientX - r.left) + 'px');
+        c.style.setProperty('--my', (ev.clientY - r.top) + 'px');
+      });
+    });
+  }
+
   /* ---------- fade-up on scroll, once ---------- */
   var fus = d.querySelectorAll('.fu');
   if ('IntersectionObserver' in w && !reduce) {
