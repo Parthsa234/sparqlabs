@@ -521,3 +521,5 @@ details p{padding:0 24px 22px;font-size:16px;line-height:1.65;color:var(--t-mute
   .row.enter{animation:none}
   .rot span{transition:none}
 }
+/* invisible bridge over the gap so the menu stays open while the pointer moves down */
+.dd-menu::before{content:"";position:absolute;left:0;right:0;top:-18px;height:18px}
