@@ -354,7 +354,18 @@ details p{padding:0 24px 22px;font-size:16px;line-height:1.65;color:var(--t-mute
 /* glass, light */
 .case:not(.feat),.tier,.quote,.people li,.convert,details,.creds li,.anchor,.shot{background:rgba(255,255,255,.62);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);border-color:rgba(255,255,255,.9);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 12px 36px -14px rgba(11,16,32,.16)}
 .white .quote,.white .people li,.white .convert{background:rgba(244,245,248,.7);border-color:rgba(227,230,238,.9)}
-.case.feat,.fq{background:radial-gradient(500px 300px at 100% 0,rgba(61,116,242,.35),transparent 60%),var(--ink)}
+.case.feat{background:radial-gradient(500px 300px at 100% 0,rgba(61,116,242,.35),transparent 60%),var(--ink)}
+/* founder card: Sparq blue, large portrait */
+.fq{position:relative;overflow:hidden;justify-content:flex-start;gap:24px;background:radial-gradient(420px 320px at 100% 0,rgba(255,255,255,.22),transparent 65%),linear-gradient(155deg,#4A80FA 0%,var(--blue) 35%,#2457D6 75%,#1C46B5 100%);box-shadow:0 30px 70px -30px rgba(36,87,214,.75),inset 0 1px 0 rgba(255,255,255,.3)}
+.fq::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:40px 40px;-webkit-mask:radial-gradient(ellipse 70% 60% at 85% 10%,#000,transparent 75%);mask:radial-gradient(ellipse 70% 60% at 85% 10%,#000,transparent 75%)}
+.fq>*{position:relative}
+.fq .fq-ph{width:128px;height:128px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.9);box-shadow:0 0 0 8px rgba(255,255,255,.14),0 18px 40px -12px rgba(5,7,13,.55)}
+.fq blockquote{flex:1}
+.fq figcaption{padding-top:20px;border-top:1px solid rgba(255,255,255,.22)}
+.fq b{font-size:18px}
+.fq span{color:rgba(255,255,255,.88)}
+.fq a{color:#fff;padding:8px 14px;white-space:nowrap;flex:none;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);text-decoration:none;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .2s}
+.fq a:hover{background:rgba(255,255,255,.24)}
 /* hover: lift + cursor spotlight */
 .case,.tier,.quote,.step,.people li,.rc,.shot{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s;position:relative}
 .glow{--mx:50%;--my:50%}
